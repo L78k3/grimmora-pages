@@ -6,21 +6,22 @@ tags: [pc, rogue, ranger]
 cssclasses: [dashboard]
 ---
 
-# ⚔️ Gage Greengather
+# ⚔ Gage Greengather
 
 > [!quote] Current Motivation
 >
 >
 
 > [!info] Vitals & Resources
-> **HP:** 49/60 | **AC:** 15 | **DC:** 13
-> **Speed:** 25 ft | **Init:** `dice: 1d20+6`
-> **Passives:** Perception: 15 | Investigation: 14
+> **Level:** Rogue (Assassin) 7 / Ranger (Gloom Stalker) 3
+> **HP:** 60/66 | **AC:** 15 | **Spell DC:** 13
+> **Speed:** 25 ft | **Initiative:** `dice: 1d20+4`
+> **Passives:** Perception: 15 | Investigation: 15
 > - [ ] **Inspiration**
-> - **1st Level Slots:**
-> 	- [x] Slot 1
-> 	- [x] Slot 2
-> 	- [ ] Slot 3
+> - **1st Level Slots:** 3
+>     - [x] Slot 1
+>     - [x] Slot 2
+>     - [ ] Slot 3
 
 ---
 
@@ -29,7 +30,7 @@ cssclasses: [dashboard]
 
 ---
 
-## ⚔️ Combat Quick-View
+## ⚔ Combat Quick-View
 ![[Gage Combat]]
 
 ---
@@ -47,5 +48,5 @@ cssclasses: [dashboard]
 
 ---
 ## 📂 Modules
-* [[Gage Combat|⚔️ Full Combat Sheet]]
+* [[Gage Combat|⚔ Full Combat Sheet]]
 * [[Gage|📜 Biography & Lore]]
