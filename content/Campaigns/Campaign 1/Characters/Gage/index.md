@@ -14,13 +14,13 @@ cssclasses: [dashboard]
 
 > [!info] Vitals & Resources
 > **Level:** Rogue (Assassin) 7 / Ranger (Gloom Stalker) 3
-> **HP:** 60/66 | **AC:** 15 | **Spell DC:** 13
+> **HP:** 35/66 | **AC:** 15 | **Spell DC:** 13
 > **Speed:** 25 ft | **Initiative:** `dice: 1d20+4`
 > **Passives:** Perception: 15 | Investigation: 15
 > - [ ] **Inspiration**
 > - **1st Level Slots:** 3
->     - [x] Slot 1
->     - [x] Slot 2
+>     - [ ] Slot 1
+>     - [ ] Slot 2
 >     - [ ] Slot 3
 
 ---
