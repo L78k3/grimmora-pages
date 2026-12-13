@@ -7,7 +7,7 @@ tags:
   - pc-module
 ---
 
-## ⚔️ Weapons & Armor
+## ⚔️ Weapons & Armour
 * **Dagger:** Easily concealable backup melee/thrown weapon (Finesse, Light, Thrown). A holdover from his days on the streets of Hjemmen.
 * **Academic Robes:** Standard issue for an establishment apprentice. Used strictly as camouflage.
 
@@ -22,6 +22,8 @@ tags:
 * Sheets of Parchment (10)
 * Little bag of sand
 * Small knife
+* 5 [Potions of Healing](https://2014.5e.tools/items.html#potion%20of%20healing_dmg)
 
 ## 💰 Currency
-* **GP:** 10 | **SP:** 0 | **CP:** 0
+* **GP:** 117 | **SP:** 0 | **CP:** 0
+

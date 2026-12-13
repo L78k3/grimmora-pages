@@ -13,13 +13,13 @@ cssclasses: [dashboard]
 > **Goal:** Quietly protect decentralised networks of hidden worshippers, find my lost found-family, and dismantle the Triumvirate's Inquisition from the shadows.
 
 > [!info] Vitals & Resources
-> **HP:** 16/16 | **AC:** 12 (15 with Mage Armor) | **Spell Save DC:** 13
-> **Speed:** 30 ft | **Init:** +2
+> **Level:** Wizard (Abjuration) 3 | **HP:** 21 max | **AC:** 12 (15 with Mage Armor)
+> **Spell Save DC:** 13 | **Spell Attack:** +5
+> **Speed:** 30 ft | **Initiative:** +2
 > **Passives:** Perception: 10 | Investigation: 15
 > - [ ] **Inspiration**
-> - [ ] **1st Level Slot 1**
-> - [ ] **1st Level Slot 2**
-> - [ ] **1st Level Slot 3**
+> - **1st-level slots:** 4
+> - **2nd-level slots:** 2
 
 ---
 
@@ -28,7 +28,7 @@ cssclasses: [dashboard]
 
 ---
 
-## ⚔️ Combat Quick-View
+## ⚔ Combat Quick-View
 ![[Gwilym Combat]]
 
 ---
@@ -45,12 +45,13 @@ cssclasses: [dashboard]
 
 ---
 ## Roleplay Cues
-* **Personality:** Plays the role of a dutiful, by-the-book apprentice to survive, burying his fast-talking, passionate anarchist true self.
-* **Flaw:** I despise authority figures so much that I will actively disobey them even when it puts me at a tactical disadvantage.
-* **Current Fixation:** Decoding the esoteric rules of the Disciples of War and watching for secret symbols left by hidden worshippers.
+* **Personality:** Reads whatever he can get his hands on, especially forbidden material; speaks quickly when nervous and fidgets with his spell components.
+* **Ideal:** Community. Protect the people the state church pushes into the shadows.
+* **Bond:** Uses his scholar’s position to funnel restricted knowledge and supplies to an underground shrine.
+* **Flaw:** Despises authority enough to disobey it even when doing so is tactically unwise.
 
 ---
 ## 📂 Modules
-* [[Gwilym Combat|⚔️ Full Combat Sheet]]
+* [[Gwilym Combat|⚔ Full Combat Sheet]]
 * [[Gwilym|📜 Biography & Lore]]
 * [[Gwilym Brick|🦉 Familiar Sheet]]
