@@ -22,7 +22,6 @@ tags:
 * Sheets of Parchment (10)
 * Little bag of sand
 * Small knife
-* 5 [Potions of Healing](https://2014.5e.tools/items.html#potion%20of%20healing_dmg)
 
 ## 💰 Currency
 * **GP:** 117 | **SP:** 0 | **CP:** 0
