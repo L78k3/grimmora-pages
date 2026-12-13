@@ -18,8 +18,15 @@ cssclasses: [dashboard]
 > **Speed:** 30 ft | **Initiative:** +2
 > **Passives:** Perception: 10 | Investigation: 15
 > - [ ] **Inspiration**
-> - **1st-level slots:** 4
-> - **2nd-level slots:** 2
+> - **1st-level slots:**
+>   - [ ] Slot 1
+>   - [ ] Slot 2
+>   - [ ] Slot 3
+>   - [ ] Slot 4
+> - **2nd-level slots:**
+>   - [ ] Slot 1
+>   - [ ] Slot 2
+
 
 ---
 
