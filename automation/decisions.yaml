@@ -37,6 +37,7 @@ aliases:
   Archmage Thessara Voidcaller: Arch-mage   # added by --review
   High Priest Meridian Dawnbringer: Meridian Dawnbringer   # added by --review
   Avalon Temple of Sol: The Order of Sol   # added by --review
+  Sargonis: Master of Ash   # added by --review
 
 # pages that are reported for a human to decide, never auto-linked
 queue_only: [Temple of Sol]
@@ -44,7 +45,7 @@ queue_only: [Temple of Sol]
 # exact strings that are always reported, never auto-linked (works even if no page matches)
 #   Sargonis/Sargonnas: your frontmatter says Master of Ash, an older entry linked Sargonnas.md - undecided
 #   Kevin/Rowan: both a bare page and a qualified page exist (Kevin (Sailor), Rowan Smith)
-queue_forms: [Sargonis, Sargonnas, Kevin, Rowan]
+queue_forms: [Sargonnas, Kevin, Rowan]
 
 # never auto-link these strings (no page, or too generic)
 never_link: [Miss Rosewood, Summer, Winter, Smoke, Brick, half-orc]
