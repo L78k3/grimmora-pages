@@ -1,0 +1,51 @@
+# automation/decisions.yaml - YOUR decisions, read by ingest_step1.py. Keep in git.
+# Chronicle frontmatter 'characters:' list (same as Entry 44)
+party: [Lavender, Gage, Theren, Temerity, Mary-Ann, Anaphel]
+
+# surface text in Tony's prose -> page filename (without .md). Exact, case-sensitive.
+aliases:
+  Diffidence: Temerity
+  Lady Star: Anaphel
+  MaryAnn: Mary-Ann
+  Angelica: Angelica Locke
+  Tm: Temerity                  # Tony's abbreviation (3x in Entry 39)
+  mages guild: Mages' Guild
+  necromancers: Necromancers    # the Organization, not the Concept page
+  Necromancers: Necromancers
+  # --- harvested from your hand-linked entries 1-44 (harvest_decisions.py), always the same page ---
+  Voss: Captain Voss            # 33x
+  Tidecaller: Tidecaller (Ship) # 12x
+  Orris: Orris Locke            # 7x (+ hand-expanded in entries 15, 39)
+  Bromelia: Lady Bromelia       # 4x
+  Morthos: Temerity             # 2x
+  Elara: Elara Mythin           # Entry 44 (Elara.md also exists - see queue_forms note)
+  Mythin: House Mythin
+  Sanctum: Arch-mage's Sanctum
+  Jade Zephyr: Jade Zephyr Casino
+  Crystalmine: Crystalmine Village
+  Albany Castle: Albany Castle (Ship)
+  Requiem: Lord Requiem
+  Greg: Greg (Bandit Captain)
+  House Knightbrook: House Nightbrook   # Tony's typo; your rule: earliest-used name wins (Adalens.md says Nightbrook)
+  Adalens Temple of Sol: Temple of Sol   # added by --review
+  Archmage’s Sanctum: Arch-mage's Sanctum   # added by --review
+  Anise: Anise Locke   # added by --review
+  Rosemary: Rosemary Locke   # added by --review
+  Silk and Spindle: Silken and Spindle   # added by --review
+  Archmage: Arch-mage   # added by --review
+  Thessara Voidcaller: Arch-mage   # added by --review
+  Archmage Thessara Voidcaller: Arch-mage   # added by --review
+  High Priest Meridian Dawnbringer: Meridian Dawnbringer   # added by --review
+  Avalon Temple of Sol: The Order of Sol   # added by --review
+
+# pages that are reported for a human to decide, never auto-linked
+queue_only: [Temple of Sol]
+
+# exact strings that are always reported, never auto-linked (works even if no page matches)
+#   Sargonis/Sargonnas: your frontmatter says Master of Ash, an older entry linked Sargonnas.md - undecided
+#   Kevin/Rowan: both a bare page and a qualified page exist (Kevin (Sailor), Rowan Smith)
+queue_forms: [Sargonis, Sargonnas, Kevin, Rowan]
+
+# never auto-link these strings (no page, or too generic)
+never_link: [Miss Rosewood, Summer, Winter, Smoke, Brick, half-orc]
+never_create: [The temple]
