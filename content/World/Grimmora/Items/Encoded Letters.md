@@ -27,7 +27,7 @@ A collection of five sealed letters found within an [[Imperial Courier Bag]]. Th
 
 ## The Letters
 
-### 1. The Mountain's Breath
+### 1. The Mountain's Breath (investigated)
 * **Text:** "Roots withered. Veins clogged, the mountain’s breath chokes. Blood runs thin. Seek the alchemist. He saw the cracks."
 * **Sender:** O.L. ([[Orris Locke|Orris Locke]])
 * **Recipient:** E.M.
@@ -37,17 +37,17 @@ A collection of five sealed letters found within an [[Imperial Courier Bag]]. Th
 * **Sender:** O.L. ([[Orris Locke|Orris Locke]])
 * **Recipient:** E.M.
 
-### 3. The Black Feather
+### 3. The Black Feather (investigated)
 * **Text:** "Black feather is plucked. Coins are missing. No ship from the west until moon’s grace. There is still a pearl. Tell Corbin the net is torn."
 * **Sender:** A.L.
 * **Recipient:** G.L.
 
 ### 4. Walls Weep Shadow
-* **Text:** "Walls weep shadow. Stones remember pain. They are redrawing the lines. The old arches tremble. No trust in the cities sleep."
+* **Text:** "Walls weep shadow. Stones remember pain. They are redrawing the lines. The old arches tremble. Seek the founders crypt. No trust in the cities sleep."
 * **Sender:** C.M.
 * **Recipient:** A.R.
 
-### 5. Operation Green Spill
+### 5. Operation Green Spill (investigated)
 * **Text:** "Operation green spill is active. The silent invaders advance. It’s tendrils grasp the sun. The gentle giant is unprepared. Deploy the wet squad. Location the third bush. East of the gilded swan’s nest. The ducks know nothing."
 * **Sender:** B.B.
 * **Recipient:** A.A.
