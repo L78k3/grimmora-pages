@@ -33,6 +33,7 @@ The Arch-mage serves as the highest executive authority in the guild-run city of
 
 ## Campaign History
 * **[[Entry 44]] (The Secret Meeting):** Following the interrogation of the alchemist [[Felix]], it was revealed that the Arch-mage held a private meeting with [[Orris Locke]] in the Inner Sanctum three days prior to the party's infiltration of the lab.
+* **[[Entry 45]] (Custody of the Cursed Stone):** Warning that the microfractured gem carried a self-destructing curse, the Archmage accepted custody of the stone from [[Temerity]] before teleporting the party back to the inn district.
 
 ## Key Relationships
 * **[[Orris Locke]]:** A member of the [[Mages' Guild]] who secured a private audience with the Arch-mage shortly before being forced into hiding.

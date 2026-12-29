@@ -44,6 +44,7 @@ His personality remains complex; while he serves an order known for its cruelty,
 * **[[Entry 18]] (The Parley in Arcadia):** Orris meets with the party in his office. He admits to hiring [[Gage]] to track Lavender to keep her safe. He telepathically informs Lavender that they are being watched and cannot speak freely, gifting her a [[Sending Stone]] to facilitate a later meeting in [[Adalens]].
 * **[[Entry 38]] (The Grey Pearl Vision):** Through a vision granted by a [[Grey Pearl]], the party sees Orris entrusting the artefact to [[Corbin]], urging him to protect Lavender and guide her to safety should she be captured.
 * **[[Entry 39]] (The Voyage to Adalens):** Lavender observes that the [[Ring of Orris]] reacts to the moonlight, glowing and frost-rimed as the party reaches Onasea. It is revealed that Orris is owed a favour by [[Captain Voss]], who facilitates the party's escape on her ship, the [[Tidecaller (Ship)]], to ensure they reach their meeting in [[Adalens]] safely.
+* **[[Entry 42]] (Flight from the Capital):** Forced to flee and lay low after someone uncovered his trail, Orris left word with [[Elara Mythin]] directing the party to seek the Alchemist within the [[Mages' Guild]].
 
 ## Key Relationships
 * **[[Lavender]]:** His eldest sister. Orris claims to love her deeply and has gone to great lengths to monitor and protect her from a distance, even while serving her primary adversaries.

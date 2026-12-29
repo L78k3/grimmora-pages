@@ -44,6 +44,7 @@ While often serving as a source of levity, Aurius has demonstrated a surprising 
 * **[[Entry 34]] (The Investigation):** Sniffed out a suspicious door on the ship, sneezing and getting knocked back by the necrotic energy within, which helped the party locate the cursed courier [[Loraleia]]. He later led the group to the cargo hold.
 * **[[Entry 35]] (The Lost Bag):** Successfully identified the scent of [[Mary-Ann Mayfield]]'s missing bag on the ship, leading to the party's introduction to her.
 * **[[Entry 38]] (The Rescue):** Alerted [[Temerity]] that their friends were in trouble (communicating via [[Runcible]]), prompting the rescue mission at the [[Onasea Sea Cave]]. He rode atop Temerity (in giant crocodile form) during the escape.
+* **[[Entry 50]] (Warning on the Wind):** Fretting atop [[Temerity]]'s eagle form, Aurius scratched urgently to warn him that something was wrong back with their friends and the snowflake star lady.
 
 ## Key Relationships
 * **[[Temerity]]:** His owner and "best friend." Aurius is fiercely loyal to the bard, often perching on his shoulder or head.
