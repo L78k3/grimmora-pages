@@ -103,3 +103,4 @@
   The bastard child was kept as a ward by the King and it was soon discovered he was an unparalleled prodigy of both might and magic. Though he was never legitimised or recognised as the King's grandchild, he was kept close and was considered one of the closest advisors to the royal family. Bestowed land and titles after a lifetime of service to the crown as the commander of the King's forces, the bastard child lived a long and propserous life, with a wife and many children, and became the founder of what would become House Locke.
 ## History
 * **[[Entry 39]]:** [[Lavender]] recalled that [[Pellor]] is the deity worshipped by her family.
+* **[[Entry 45]] (Disowned Blood at the Ball):** After spotting her younger sister [[Angelica Locke|Angelica]] and mother [[Rosemary Locke|Rosemary]] at the ball, [[Lavender]] confessed to [[Anaphel]] that her family had disowned her.

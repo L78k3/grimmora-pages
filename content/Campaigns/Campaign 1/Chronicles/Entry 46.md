@@ -25,7 +25,7 @@ characters:
 
 [[Gage]] wants to check out the mages guild to see the aftermath of the attack. 
 
-[[Temerity]] rose early and is playing mood music to accompany breakfast with his menagerie. [[Brian]] is plotting to take over the world. 
+[[Temerity]] rose early and is playing mood music to accompany breakfast with his menagerie. [[Brian (Squirrel)|Brian]] is plotting to take over the world. 
 
 Mary-Ann heads to see Elise at her home. She tells her about Hector. Elise danced with several men and had a great time. Elise says that she wants to defer their world tour. Mary-Ann says she doesn’t mind – she’s been having fun with her current companions. 
 

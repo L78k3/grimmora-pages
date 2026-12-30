@@ -35,6 +35,7 @@ House Mythin aligns itself "on the side of knowledge." Their current directive i
 ## Our Interactions
 
 The party first interacted with House Mythin in **[[Entry 42]]**. After attempting to contact [[Orris Locke]] using their [[Sending Stone]], the party was redirected to the House Mythin estate by a halfling messenger. [[Lavender]], [[Mary-Ann]], and [[Anaphel]] secured an audience with Lady [[Elara Mythin]], who revealed that Orris had fled because "someone is onto him." She pledged her allegiance to their cause and agreed to meet the party the following morning to search the [[Arch-mage's Sanctum]] for "The Alchemist."
+* **[[Entry 44]] (Credentials and Psychic Wards):** Using a family appointment to bring the party inside the guild headquarters, [[Elara Mythin|Elara]] freed [[Lavender]] from psychic wards and ran for help when [[Felix]] attacked.
 
 ---
 

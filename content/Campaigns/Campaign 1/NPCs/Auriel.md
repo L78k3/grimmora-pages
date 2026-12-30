@@ -42,6 +42,9 @@ Recently, her presence in [[grimmora-index|Grimmora]] has waned. Her temples hav
 * **[[Entry 37]] (The Fading):** While examining the [[Ring of Orris]], Lavender and Anaphel sensed an intense "anti-heat" and a void where Auriel's presence should be. They hypothesized that the goddess has been trapped within the ring by the necromancers to tip the balance of power.
 * **[[Entry 39]] (Severed Connection):** Anaphel confessed that they can no longer feel their connection to their mother, stating they "don't have something anymore."
 * **[[Entry 41]] (The Master's Target):** The high priestess Lyra revealed that the Master of Ash seeks to destroy Auriel, who is trapped within Lavender's ring, to eliminate his competition for balance. Temerity discovered through mind-reading that releasing the goddess from her prison requires a highly complex and dangerous procedure.
+* **[[Entry 46]] (Siphoned Power in the Cellar):** Beneath a freezing, purposefully desecrated shrine, the party disrupted a dagger-and-heart ritual designed to siphon divine power and erase the goddess's name.
+* **[[Entry 47]] (Offering of Snowflake Ash):** After the maddened old priest died in an alley, [[Anaphel]] and [[Temerity]] cremated his body as a sacred offering that left snowflake-shaped ash.
+* **[[Entry 50]] (Pact for Restored Memories):** Speaking inside [[Lavender]]'s mind after the temple battle, the goddess recognized her devotion and agreed to restore [[Anaphel]]'s memories despite the physical cost.
 
 ## Key Relationships
 * **[[Lavender]]:** Her champion and devoted follower. Auriel has taken a direct interest in Lavender's growth, testing her resolve and granting her divine power.

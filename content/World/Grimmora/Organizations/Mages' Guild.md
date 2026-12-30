@@ -34,6 +34,7 @@ As a ruling guild, their primary directive includes governing the city of [[Adal
 ## Our Interactions
 
 The party learned of the Mages' Guild's significant authority upon their arrival in [[Adalens]]. During a meeting at the [[House Mythin]] estate, Lady [[Elara Mythin]] revealed that "The Alchemist" could be found within the guild's [[Arch-mage's Sanctum]]. This revelation led [[Lavender]] to the realization that her brother, [[Orris Locke]], is a member of the guild. The party has arranged to meet Elara at the sanctum to locate The Alchemist.
+* **[[Entry 44]] (Alchemical Betrayal Among Researchers):** Escorted past psychic wards into the sixth-floor lab by [[Elara Mythin|Elara]], the party subdued the rogue alchemist [[Felix]] with help from researchers [[Miriam]] and [[Thomas]].
 
 ---
 

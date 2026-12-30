@@ -37,6 +37,7 @@ The Winter's Core is the central "competition" of the [[Master of Ash]]. By seek
 * **[[Entry 39]] (Moonlight Resonance):** The [[Ring of Orris]] began refracting moonlight and forming rime, leading [[Anaphel]] and [[Lavender]] to theorize that the goddess [[Auriel]] was trapped within.
 * **[[Entry 40]] (The Master's Demand):** The undead captain of the *Frozen Wraith* demanded the "ring containing the Winter's Core" in the name of the [[Master of Ash]].
 * **[[Entry 41]] (The High Priestess):** [[Lyra Valstrath]] confirmed the Master of Ash has sought the ring to destroy his competition - the entity of balance inside. She identified her predecessor in this hunt as [[Magnus]].
+* **[[Entry 45]] (Orders Signed in Ash):** An Infernal letter recovered from [[Felix]]'s pockets warned that [[Lavender]] had brought the core into the city and ordered its retrieval before the [[Arch-mage|Archmage]] learned its secret.
 
 ## Acquisition
 * **Obtained In:** [[Entry 16]] (Found unknowingly in a mead bottle).
