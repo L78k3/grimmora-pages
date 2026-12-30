@@ -64,12 +64,12 @@ def read_rtf(path):
                 skip_depth = None
             depth = max(0, depth - 1)
             i += 1
-        elif ch == "\":
+        elif ch == "\\":
             i += 1
             if i >= n:
                 break
             nxt = raw[i]
-            if nxt in "\{}":
+            if nxt in "\\{}":
                 if skip_depth is None:
                     buf.append(nxt)
                 i += 1
@@ -89,11 +89,9 @@ def read_rtf(path):
                 if skip_depth is None:
                     skip_depth = depth
                 i += 1
-            elif nxt in "
-":
+            elif nxt in "\r\n":
                 if skip_depth is None:
-                    buf.append("
-")
+                    buf.append("\n")
                 i += 1
             else:
                 j = i
@@ -112,8 +110,7 @@ def read_rtf(path):
                     skip_depth = depth
                 elif skip_depth is None:
                     if word in ("par", "line"):
-                        buf.append("
-")
+                        buf.append("\n")
                     elif word == "tab":
                         buf.append(" ")
                     elif word == "emdash":
@@ -124,8 +121,7 @@ def read_rtf(path):
                         buf.append("'")
                     elif word in ("ldblquote", "rdblquote"):
                         buf.append('"')
-        elif ch in "
-":
+        elif ch in "\r\n":
             i += 1
         else:
             if skip_depth is None:
