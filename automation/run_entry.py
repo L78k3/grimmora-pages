@@ -64,6 +64,8 @@ def main() -> None:
         description="Stage, preview, and publish a new chronicle .docx from _inbox/."
     )
     ap.add_argument("files", nargs="*", help="Optional .docx path(s). Defaults to all *.docx in _inbox/.")
+    ap.add_argument("--campaign", default="Campaign 1", help="Target campaign (e.g. 'Campaign 1' or 'Campaign 2').")
+    ap.add_argument("--world", default=None, help="Target world (default: Vanestra for Campaign 2, else Grimmora).")
     ap.add_argument("--no-discover", action="store_true", help="Skip --discover on ingest_step1.py.")
     ap.add_argument("--no-history", action="store_true", help="Skip --history on ingest_step1.py.")
     ap.add_argument("--no-review", action="store_true", help="Skip --review on ingest_step1.py.")
@@ -80,7 +82,8 @@ def main() -> None:
     print(f"Found {len(docx_files)} chronicle file(s): {', '.join(p.name for p in docx_files)}")
 
     # 1. Stage with ingest_step1.py
-    ingest_cmd = [sys.executable, str(AUTOMATION / "ingest_step1.py"), *(str(p) for p in docx_files)]
+    world = args.world or ("Vanestra" if args.campaign == "Campaign 2" else "Grimmora")
+    ingest_cmd = [sys.executable, str(AUTOMATION / "ingest_step1.py"), "--campaign", args.campaign, "--world", world, *(str(p) for p in docx_files)]
     if not args.no_discover:
         ingest_cmd.append("--discover")
     if not args.no_history:
@@ -94,7 +97,7 @@ def main() -> None:
 
     # 2. Preview staged output
     print("\n=== PREVIEW (publish_staged.py --dry-run) ===")
-    rc = run_cmd([sys.executable, str(AUTOMATION / "publish_staged.py"), "--dry-run"])
+    rc = run_cmd([sys.executable, str(AUTOMATION / "publish_staged.py"), "--campaign", args.campaign, "--dry-run"])
     if rc != 0:
         sys.exit(rc)
 
@@ -105,7 +108,7 @@ def main() -> None:
 
     do_push = args.push or ask_yes_no("Commit and push to origin/v4 after publishing?", default=True)
 
-    pub_cmd = [sys.executable, str(AUTOMATION / "publish_staged.py")]
+    pub_cmd = [sys.executable, str(AUTOMATION / "publish_staged.py"), "--campaign", args.campaign]
     if not args.no_state:
         pub_cmd += ["--update-state", "--yes"]
     if do_push:

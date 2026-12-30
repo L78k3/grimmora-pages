@@ -30,20 +30,20 @@ LOCATION = {"building", "city", "town", "village", "district", "landmark", "dung
 # type -> (template file in content/System/Templates or None, folder under content/)
 TYPE_MAP = {
     "npc": ("NPC", "Campaigns/{c}/NPCs"),
-    "organization": ("Organization", "World/Grimmora/Organizations"),
-    "item": ("Item", "World/Grimmora/Items"),
-    "building": ("Location - Building", "World/Grimmora/Locations/Buildings"),
-    "city": ("Location - City", "World/Grimmora/Locations/Cities"),
-    "town": ("Location - Town", "World/Grimmora/Locations/Towns"),
-    "village": ("Location - Village", "World/Grimmora/Locations/Villages"),
-    "district": ("Location - District", "World/Grimmora/Locations/Districts"),
-    "landmark": ("Location - Landmark", "World/Grimmora/Locations/Landmarks"),
-    "dungeon": ("Location - Dungeon", "World/Grimmora/Locations/Dungeons-and-Lairs"),
-    "region": ("Location - Region", "World/Grimmora/Regions"),
+    "organization": ("Organization", "World/{w}/Organizations"),
+    "item": ("Item", "World/{w}/Items"),
+    "building": ("Location - Building", "World/{w}/Locations/Buildings"),
+    "city": ("Location - City", "World/{w}/Locations/Cities"),
+    "town": ("Location - Town", "World/{w}/Locations/Towns"),
+    "village": ("Location - Village", "World/{w}/Locations/Villages"),
+    "district": ("Location - District", "World/{w}/Locations/Districts"),
+    "landmark": ("Location - Landmark", "World/{w}/Locations/Landmarks"),
+    "dungeon": ("Location - Dungeon", "World/{w}/Locations/Dungeons-and-Lairs"),
+    "region": ("Location - Region", "World/{w}/Regions"),
     "quest": ("Quest", "Campaigns/{c}/Quests"),
-    "concept": (None, "World/Grimmora/Concepts"),
-    "deity": (None, "World/Grimmora/Concepts"),
-    "creature": (None, "World/Grimmora/Concepts"),
+    "concept": (None, "World/{w}/Concepts"),
+    "deity": (None, "World/{w}/Concepts"),
+    "creature": (None, "World/{w}/Concepts"),
 }
 HEADER_KEY = {"npc": "npc", "organization": "organization", "item": "item", "quest": "quest",
               **{t: "location" for t in LOCATION}}
@@ -383,7 +383,7 @@ def run(entry, canonical, ents, dec, dpath, args, out_dir, known, input_fn=input
         if not stem or stem.lower() in {s.lower() for s in ents}:
             print(f"  skipped {acc['stem']!r}: a page with that name already exists")
             continue
-        folder = TYPE_MAP[etype][1].format(c=args.campaign)
+        folder = TYPE_MAP[etype][1].format(c=args.campaign, w=getattr(args, "world", "Grimmora"))
         text = build_stub(args.vault, etype, stem, acc["aliases"], entry, acc["quote"], cfg)
         rel = f"{folder}/{stem}.md"
         review.write_text(out_dir / "new_pages" / rel, text)

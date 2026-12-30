@@ -115,15 +115,18 @@ def main() -> None:
         mp.write_text(json.dumps(ents, indent=2, ensure_ascii=False) + "\n", encoding="utf-8", newline="\n")
         print(f"Refreshed automation/manifest.json ({len(ents)} entities)")
 
-    # Rebuild Quartz index.md hubs (+ optional Ollama State of the Campaign)
-    rebuild_cmd = [sys.executable, str(AUTOMATION / "rebuild_indexes.py")]
-    if args.dry_run:
-        rebuild_cmd.append("--dry-run")
-    if args.update_state:
-        rebuild_cmd.append("--update-state")
-        if args.yes and not args.dry_run:
-            rebuild_cmd.append("--yes")
-    run_cmd(rebuild_cmd)
+    # Rebuild Quartz index.md hubs (Campaign 1 / Grimmora only for now)
+    if args.campaign == "Campaign 1":
+        rebuild_cmd = [sys.executable, str(AUTOMATION / "rebuild_indexes.py")]
+        if args.dry_run:
+            rebuild_cmd.append("--dry-run")
+        if args.update_state:
+            rebuild_cmd.append("--update-state")
+            if args.yes and not args.dry_run:
+                rebuild_cmd.append("--yes")
+        run_cmd(rebuild_cmd)
+    else:
+        print(f"Skipping Campaign 1 index rebuild for {args.campaign}.")
 
     # Clear _inbox/out/
     if args.dry_run:

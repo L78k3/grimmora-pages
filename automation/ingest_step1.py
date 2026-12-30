@@ -82,12 +82,22 @@ def read_fm(f):
     return d if isinstance(d, dict) else {}
 
 
-def build_manifest(vault):
+def build_manifest(vault, campaign=None, world=None):
     content = Path(vault) / "content"
     ents = {}
+    allowed_prefixes = None
+    if campaign or world:
+        allowed_prefixes = tuple(
+            p for p in (
+                f"Campaigns/{campaign}/" if campaign else None,
+                f"World/{world}/" if world else None,
+            ) if p
+        )
     for f in sorted(content.rglob("*.md")):
         rel = f.relative_to(content).as_posix()
         if not INCLUDE_RE.match(rel) or f.stem in SKIP_STEMS:
+            continue
+        if allowed_prefixes and not rel.startswith(allowed_prefixes):
             continue
         parts = rel.split("/")
         if "Characters" in parts:                      # only <Name>/<Name>.md, or Characters/NPCs/*
@@ -248,6 +258,7 @@ def main():
     ap.add_argument("--rediscover", action="store_true", help="ask the model again even if a cached answer exists")
     ap.add_argument("--model", default=None, help="Ollama model (default: automation/config.yaml)")
     ap.add_argument("--campaign", default="Campaign 1")
+    ap.add_argument("--world", default=None, help="World folder (default: Vanestra for Campaign 2, else Grimmora)")
     ap.add_argument("--history", action="store_true", help="Step 3: propose Campaign History bullets for mentioned pages")
     ap.add_argument("--history-dry", action="store_true", help="show proposed bullets next to existing ones; write nothing")
     ap.add_argument("--history-types", default="pc,npc,organization,item")
@@ -256,12 +267,20 @@ def main():
     ap.add_argument("--history-force", action="store_true", help="propose even if the page already has a bullet for the entry")
     ap.add_argument("--rehistory", action="store_true", help="ask the model again even if answers are cached")
     a = ap.parse_args()
-    dpath = Path(a.decisions or Path(a.vault) / "automation" / "decisions.yaml")
+    if not a.world:
+        a.world = "Vanestra" if a.campaign == "Campaign 2" else "Grimmora"
+    if a.decisions:
+        dpath = Path(a.decisions)
+    elif a.campaign != "Campaign 1":
+        slug = re.sub(r"[^a-z0-9]+", "", a.campaign.lower())
+        dpath = Path(a.vault) / "automation" / f"decisions_{slug}.yaml"
+    else:
+        dpath = Path(a.vault) / "automation" / "decisions.yaml"
     dec = yaml.safe_load(dpath.read_text(encoding="utf-8")) if dpath.exists() else {}
     dec = dec or {}
     epath = Path(a.vault) / "automation" / "entry_decisions.yaml"
     once_all = (yaml.safe_load(epath.read_text(encoding="utf-8")) or {}) if epath.exists() else {}
-    ents = build_manifest(a.vault)
+    ents = build_manifest(a.vault, campaign=a.campaign, world=a.world)
     for stem, e in discover.load_pending_stubs(a.out).items():      # stubs from earlier runs, not yet in content/
         ents.setdefault(stem, e)
     auto, weak, amb = build_forms(ents, dec)
@@ -304,7 +323,7 @@ def main():
         locs = [s for _, _, s in links if ents[s]["type"] in LOC_TYPES]
         fm = ["---", "type: chronicle",
               "location:" + ("" if locs else " []")] + [f'  - "[[{s}]]"' for s in locs]
-        fm += ["world: Grimmora", "campaign: Campaign 1", "characters:"]
+        fm += [f"world: {a.world}", f"campaign: {a.campaign}", "characters:"]
         fm += [f'  - "[[{p}]]"' for p in dec.get("party", [])] + ["---", "", f"# {entry}", ""]
         write(Path(a.out, f"{entry}.md"), "\n".join(fm) + "\n" + body + "\n")
         hreport = None
