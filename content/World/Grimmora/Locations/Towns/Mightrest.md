@@ -73,6 +73,10 @@ Mightrest serves as a crucial resupply point for mountain expeditions:
 ## History
 
 Originally a thriving mountain town known for its griffin experts and as a staging point for mountain expeditions. The arrival of the [[Vampire Lord]] six months before our visit plunged the town into darkness and fear.
+* **[[Entry 03]] (Northward from Frostpeak Pass):** Became the party's next destination after they left [[Frostpeak Pass]] in search of a griffin expert.
+* **[[Entry 04]] (Investigating the Plague):** Became the focus of [[Temerity]]'s investigation into the mysterious plague afflicting the town.
+* **[[Entry 06]] (Gorg's Condition):** Was the boundary of [[Gorg]]'s bargain requiring [[Temerity]] to behave properly while staying in town.
+* **[[Entry 07]] (Departure for the Mountains):** Served as the party's staging point before they completed their task and headed into the mountains to the northeast.
 
 ## Current Status
 

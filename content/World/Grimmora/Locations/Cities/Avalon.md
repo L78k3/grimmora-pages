@@ -83,6 +83,11 @@ We've passed through Avalon several times:
 - Used the city as a waypoint for various quests
 
 The city has proven to be a reliable place for rest, resupply, and gathering information.
+* **[[Entry 02]] (Arrival at the South-West Gate):** Received the weary party at its south-west gate after they fled the hag and talked their way past the guards.
+* **[[Entry 03]] (Missing Merchant at the North Gate):** Saw the party reach the north gate only to find the merchant they had instructed to wait was gone.
+* **[[Entry 27]] (Caravan Return):** Received the party's caravan mid-afternoon after their southward journey.
+* **[[Entry 28]] (Pre-Dawn Arrival at the Port):** Was reached before dawn by [[Temerity]], who traveled off the road after dark and arrived near the port.
+* **[[Entry 46]] (Fears of a Compromised Temple):** Sent a strange letter that raised fears the city's [[Temple of Sol]] had been compromised by [[Necromancers|necromancers]].
 
 ---
 

@@ -62,3 +62,8 @@ We've heard that necromancers have taken control of this city, but we don't know
 **Status:** Hostile territory - approach with extreme caution
 
 **Related:** [[Necromancers]] • [[Orris' Secret Lair]]
+
+## Campaign History
+* **[[Entry 15]] (Stealthy Approach):** Was approached stealthily through the forest by the party, who later returned to deliver the flower to the bartender.
+* **[[Entry 18]] (Duty Against the Undead):** Prompted [[Lavender]] to declare that the party owed it to the city's people to confront the undead scourge.
+* **[[Entry 19]] (Bastion of the Necromancers):** Was reported by [[Lavender]] to have fallen into a bastion of the [[Necromancers|necromancers]].

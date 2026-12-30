@@ -85,3 +85,7 @@ Midward was a key stop on our journey to [[Adalens]]. The town provides:
 **Related Locations:** [[Pinechill]] • [[Onasea]] • [[Durendal]]
 
 **Session References:** [[Entry 19]] • [[Entry 22]] • [[Entry 26]]
+
+## Campaign History
+* **[[Entry 22]] (Mid-Afternoon Arrival):** Welcomed the party mid-afternoon as they traveled south in search of a caravan.
+* **[[Entry 26]] (Meditation South of Town):** Provided the quiet outskirts to the south where [[Temerity]] spent the day meditating.

@@ -32,5 +32,9 @@ The **Temple of Sol** is a large religious building in [[Avalon]] dedicated to [
 
 * **[[Priest of Sol (Avalon)]]:** The head priest who is currently being blackmailed by necromancers.
 
+
+## Campaign History
+* **[[Entry 46]] (Warning Between High Priests):** Was linked to correspondence between [[Meridian Dawnbringer|High Priest Meridian Dawnbringer]] in [[Avalon]] and High Sun [[Cassius Lightholme]] in [[Adalens]] amid fears of necromantic infiltration.
+
 ---
 **Related:** [[Avalon]], [[Sol]], [[Entry 28]]

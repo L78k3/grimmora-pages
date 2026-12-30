@@ -57,6 +57,9 @@ As a major fey city, Bridgeport likely has connections to various fey courts, in
 We were transported to Bridgeport by the [[eladrin]]. The city was overwhelming in its magical nature - filled with pixies darting about and architecture that seemed alive with seasonal magic.
 
 The experience of being in a fey version of [[Avalon]] was both familiar and utterly alien. Everything had a dreamlike, intensified quality to it.
+* **[[Entry 03]] (Fey Harbour):** Appeared in fey-mirrored form when the party discovered themselves aboard a ship in the city's harbour.
+* **[[Entry 30]] (Journey to Bridgeport):** Was reached by the party as they traveled north from the enclave.
+* **[[Entry 31]] (Crossing to the Harbour):** Saw the party cross the city to reach the harbour.
 
 ## Travel
 
