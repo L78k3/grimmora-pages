@@ -1,12 +1,26 @@
 ---
 title: Vanestra
+type: world_index
+tags:
+  - world
+  - vanestra
 ---
 
 # The World of Vanestra
 
-Welcome to Vanestra?the setting for Campaign 2.
+Welcome to **Vanestra** ? the setting for [[Campaigns/Campaign 2/index|Campaign 2: A Modern Magical Prometheus]].
 
-## Regions & Locations
-* **Regions:** Browse `World/Vanestra/Regions`
-* **Towns & Villages:** Browse `World/Vanestra/Locations/Towns` and `World/Vanestra/Locations/Villages`
-* **Organizations:** Browse `World/Vanestra/Organizations`
+---
+
+## Regions
+* **[[The Northern Forest]]** ? Dense northern woods concealing [[Master Drev's Tower]].
+
+## Towns, Villages & Landmarks
+* **[[Alitrestan]]** ? Town northeast of [[Master Drev's Tower]].
+* **[[Daggatt]]** ? Coastal town south of the forest with a prominent lighthouse.
+* **[[Hjemmen]]** ? Village northwest of the tower; [[Gwilym]]'s birthplace.
+* **[[Master Drev's Tower]]** ? Secluded research tower and restricted library north of [[Daggatt]].
+
+## Organizations
+* **[[The Triumvirate]]** ? Ruling state authority and Inquisition.
+* **[[Disciples of War]]** ? Martial faction operating in Vanestra.

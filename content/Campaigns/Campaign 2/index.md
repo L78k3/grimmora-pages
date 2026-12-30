@@ -8,37 +8,32 @@ tags:
   - campaign-2
 ---
 
-# Rime of the Soul-Stolen
+# A Modern Magical Prometheus
 
 > [!abstract] Campaign Overview
-> 
+> Set in the world of [[World/Vanestra/index|Vanestra]], where [[The Triumvirate]] tightly polices magic and dissidents. The party?[[Edek|Edek Firehelm]], [[Gwilym|Gwilym Lackmount]], and [[Onyx]]?began their journey on the road from [[Hjemmen]] to [[Daggatt]], uncovering a slaughtered town and a bear attack at [[Master Drev's Tower]].
 
 ---
 
-## 📜 Narrative Movements
+## Narrative Movements
 
-### Movement I: 
-
----
-
-## 📂 Campaign Archives
-
-### 📖 [[Chronicles/index|The Chronicles]]
-A complete chronological record of the party's journey, from the first meeting in Durvish City to the current voyage on the Tidecaller.
-
-### 👥 [[NPCs/index|Key Figures]]
-Biographies of major allies like [[Shrike]], and primary antagonists like X and Y.
-
-### ⚔️ [[Events/index|Major Confrontations]]
-Detailed records of tactical peaks, including the X, the Y and the Z.
-
-### 🗺️ [[Quests/index|Active Missions]]
-Current objectives and contracts, primarily the X and the Y.
-
-### 📅 [[Sessions/index|Session Logs]]
-Out-of-character logs tracking play dates and technical notes from 2023.
+### Movement I: The Road to Daggatt
+* **[[Session 20261108]]:** Repelled a goblin ambush on the road from [[Hjemmen]], found [[Daggatt]] slaughtered, and fought off two brown bears attacking [[Master Drev's Tower]], leaving [[Master Drev]] unconscious.
 
 ---
 
-## 🛡️ The Party
-* 
+## The Party
+
+* **[[Edek|Edek Firehelm]]** ? Hill Dwarf Barbarian 2 *(Suzanne)*
+* **[[Gwilym|Gwilym Lackmount]]** ? Human Wizard (Abjuration) 2 *(Luke)*
+* **[[Onyx]]** ? Hexblood Sorcerer (Wild Magic) *(Emily)*
+
+---
+
+## Campaign Archives
+
+* **[[Campaigns/Campaign 2/Characters/index|Characters]]** ? Party dossiers, combat modules, and character sheets.
+* **Sessions:** [[Session 20261108]]
+* **Active Quests:** [[The Daggatt Lighthouse]]
+* **Key NPCs:** [[Master Drev]], [[Bishop Greggan]], [[Jasper (Cleric)]], [[Daggatt Jail Survivor]], [[Brick]], [[The Predecessor]], [[The Mentor]]
+* **Extracts:** [[Gwilym Prologue]]

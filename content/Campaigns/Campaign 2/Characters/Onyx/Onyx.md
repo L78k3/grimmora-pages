@@ -1,10 +1,10 @@
 ---
-title: Oynx
+title: Onyx
 type: pc
 race: Hexblood
 class: Sorcerer (Wild Magic) 1
 location: A Place
-campaign: Campaign 1
+campaign: Campaign 2
 tags:
   - pc
   - party-member

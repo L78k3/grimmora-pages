@@ -4,7 +4,7 @@ type: pc
 race: Human (Illuskan Variant)
 class: Wizard (Abjuration) 2
 location: Master Drev's Tower (North of Daggatt)
-campaign: Campaign 1
+campaign: Campaign 2
 tags:
   - pc
   - party-member
