@@ -8,6 +8,7 @@ aliases:
   Lady Star: Anaphel
   MaryAnn: Mary-Ann
   Angelica: Angelica Locke
+  Brimothy: Brian (Squirrel)
   Tm: Temerity                  # Tony's abbreviation (3x in Entry 39)
   mages guild: Mages' Guild
   necromancers: Necromancers    # the Organization, not the Concept page
@@ -44,8 +45,8 @@ queue_only: [Temple of Sol]
 
 # exact strings that are always reported, never auto-linked (works even if no page matches)
 #   Sargonis/Sargonnas: your frontmatter says Master of Ash, an older entry linked Sargonnas.md - undecided
-#   Kevin/Rowan: both a bare page and a qualified page exist (Kevin (Sailor), Rowan Smith)
-queue_forms: [Sargonnas, Kevin, Rowan]
+#   Kevin/Rowan/Brian: both a bare page and a qualified page exist (Kevin (Sailor), Rowan Smith, Brian (Squirrel))
+queue_forms: [Sargonnas, Kevin, Rowan, Brian]
 
 # never auto-link these strings (no page, or too generic)
 never_link: [Miss Rosewood, Summer, Winter, Smoke, Brick, half-orc]

@@ -9,3 +9,10 @@ tsconfig.tsbuildinfo
 private/
 .replit
 replit.nix
+# Local automation scratch & Python caches
+_inbox/
+__pycache__/
+*.py[cod]
+v2_code_bundle.txt
+context.py
+content/Campaigns/Campaign 2/Extracts/
