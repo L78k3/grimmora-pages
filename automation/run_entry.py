@@ -1,0 +1,132 @@
+#!/usr/bin/env python3
+"""One-command wrapper for ingesting a new chronicle .docx from _inbox/.
+
+1. Finds new .docx file(s) in _inbox/ (or uses explicit file paths).
+2. Runs automation/ingest_step1.py (--discover --history --review).
+3. Previews staged output via automation/publish_staged.py --dry-run.
+4. On confirmation, publishes to content/, updates State of the Campaign via
+   local Ollama, clears _inbox/out/, and optionally commits + pushes to origin/v4.
+5. Archives processed .docx file(s) to _inbox/archive/ (unless --keep-inbox).
+
+Usage:
+  python automation/run_entry.py
+  python automation/run_entry.py _inbox/Entry51.docx
+  python automation/run_entry.py --no-discover --no-review
+"""
+
+from __future__ import annotations
+
+import argparse
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+VAULT = Path(__file__).resolve().parent.parent
+AUTOMATION = VAULT / "automation"
+INBOX = VAULT / "_inbox"
+
+
+def find_docx_files(explicit: list[str]) -> list[Path]:
+    if explicit:
+        paths = [Path(p) for p in explicit]
+        missing = [str(p) for p in paths if not p.exists()]
+        if missing:
+            sys.exit(f"File(s) not found: {', '.join(missing)}")
+        return paths
+    if not INBOX.exists():
+        return []
+    return sorted(
+        p for p in INBOX.glob("*.docx")
+        if not p.name.startswith("~$")
+    )
+
+
+def run_cmd(cmd: list[str]) -> int:
+    print(f"\n$ {' '.join(cmd)}")
+    res = subprocess.run(cmd, cwd=VAULT)
+    return res.returncode
+
+
+def ask_yes_no(prompt: str, default: bool = False) -> bool:
+    suffix = " [Y/n]: " if default else " [y/N]: "
+    try:
+        ans = input(prompt + suffix).strip().lower()
+    except EOFError:
+        return default
+    if not ans:
+        return default
+    return ans in {"y", "yes"}
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(
+        description="Stage, preview, and publish a new chronicle .docx from _inbox/."
+    )
+    ap.add_argument("files", nargs="*", help="Optional .docx path(s). Defaults to all *.docx in _inbox/.")
+    ap.add_argument("--no-discover", action="store_true", help="Skip --discover on ingest_step1.py.")
+    ap.add_argument("--no-history", action="store_true", help="Skip --history on ingest_step1.py.")
+    ap.add_argument("--no-review", action="store_true", help="Skip --review on ingest_step1.py.")
+    ap.add_argument("--no-state", action="store_true", help="Skip Ollama --update-state on publish.")
+    ap.add_argument("--keep-inbox", action="store_true", help="Do not move processed .docx files to _inbox/archive/.")
+    ap.add_argument("--push", action="store_true", help="Skip the push prompt and automatically commit + push after publish confirmation.")
+    args = ap.parse_args()
+
+    docx_files = find_docx_files(args.files)
+    if not docx_files:
+        print("No .docx files found in _inbox/. Drop Entry 51.docx into _inbox/ and re-run.")
+        return
+
+    print(f"Found {len(docx_files)} chronicle file(s): {', '.join(p.name for p in docx_files)}")
+
+    # 1. Stage with ingest_step1.py
+    ingest_cmd = [sys.executable, str(AUTOMATION / "ingest_step1.py"), *(str(p) for p in docx_files)]
+    if not args.no_discover:
+        ingest_cmd.append("--discover")
+    if not args.no_history:
+        ingest_cmd.append("--history")
+    if not args.no_review:
+        ingest_cmd.append("--review")
+
+    rc = run_cmd(ingest_cmd)
+    if rc != 0:
+        sys.exit(f"ingest_step1.py exited with code {rc}; aborting before publish.")
+
+    # 2. Preview staged output
+    print("\n=== PREVIEW (publish_staged.py --dry-run) ===")
+    rc = run_cmd([sys.executable, str(AUTOMATION / "publish_staged.py"), "--dry-run"])
+    if rc != 0:
+        sys.exit(rc)
+
+    # 3. Confirm publish
+    if not ask_yes_no("\nPublish staged files into content/ and rebuild all indexes?", default=False):
+        print("Stopped before publish. Staged files remain in _inbox/out/ for manual review.")
+        return
+
+    do_push = args.push or ask_yes_no("Commit and push to origin/v4 after publishing?", default=True)
+
+    pub_cmd = [sys.executable, str(AUTOMATION / "publish_staged.py")]
+    if not args.no_state:
+        pub_cmd += ["--update-state", "--yes"]
+    if do_push:
+        pub_cmd.append("--push")
+
+    rc = run_cmd(pub_cmd)
+    if rc != 0:
+        sys.exit(rc)
+
+    # 4. Archive processed .docx files
+    if not args.keep_inbox:
+        archive_dir = INBOX / "archive"
+        archive_dir.mkdir(parents=True, exist_ok=True)
+        for p in docx_files:
+            if p.parent.resolve() == INBOX.resolve():
+                dest = archive_dir / p.name
+                shutil.move(str(p), str(dest))
+                print(f"Archived -> _inbox/archive/{p.name}")
+
+    print("\nDone! Vault is updated.")
+
+
+if __name__ == "__main__":
+    main()
