@@ -1,6 +1,18 @@
 # automation/decisions_campaign2.yaml - Campaign 2 (A Modern Magical Prometheus / Vanestra)
 party: [Edek, Gwilym, Onyx]
 
-aliases: {}
+aliases:
+  Daggart: Daggatt
+  Edec: Edek
+  Edec Firehorn: Edek
+  Gwyl: Gwilym
+  Gwil: Gwilym
+  Gwyllam: Gwilym
+  Gwyllam Lackmount: Gwilym
+  Blanca: Onyx
+  Jasper: Jasper (Cleric)
+  Jasper Copperwind: Jasper (Cleric)
+  Drev: Master Drev
+  Master Drev's tower: Master Drev's Tower
 
 never_link: []

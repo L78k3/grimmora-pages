@@ -48,6 +48,102 @@ def norm(s):                      # apostrophe normalisation, 1 char -> 1 char (
 
 
 # ---------------------------------------------------------------- docx -> canonical text
+def read_rtf(path):
+    """Minimal stdlib RTF -> [(paragraph_text, is_heading)] matching read_docx()."""
+    raw = Path(path).read_bytes().decode("latin-1", errors="ignore")
+    out, buf, skip_depth, depth = [], [], None, 0
+    skip_dests = {"fonttbl", "colortbl", "stylesheet", "info", "pict", "object", "header", "footer"}
+    i, n = 0, len(raw)
+    while i < n:
+        ch = raw[i]
+        if ch == "{":
+            depth += 1
+            i += 1
+        elif ch == "}":
+            if skip_depth is not None and depth <= skip_depth:
+                skip_depth = None
+            depth = max(0, depth - 1)
+            i += 1
+        elif ch == "\":
+            i += 1
+            if i >= n:
+                break
+            nxt = raw[i]
+            if nxt in "\{}":
+                if skip_depth is None:
+                    buf.append(nxt)
+                i += 1
+            elif nxt == "'":
+                hx = raw[i + 1:i + 3]
+                if skip_depth is None and len(hx) == 2:
+                    try:
+                        buf.append(bytes.fromhex(hx).decode("cp1252", errors="replace"))
+                    except ValueError:
+                        pass
+                i += 3
+            elif nxt == "~":
+                if skip_depth is None:
+                    buf.append(" ")
+                i += 1
+            elif nxt == "*":
+                if skip_depth is None:
+                    skip_depth = depth
+                i += 1
+            elif nxt in "
+":
+                if skip_depth is None:
+                    buf.append("
+")
+                i += 1
+            else:
+                j = i
+                while j < n and raw[j].isalpha():
+                    j += 1
+                word = raw[i:j]
+                k = j
+                if k < n and raw[k] == "-":
+                    k += 1
+                while k < n and raw[k].isdigit():
+                    k += 1
+                if k < n and raw[k] == " ":
+                    k += 1
+                i = k
+                if word in skip_dests and skip_depth is None:
+                    skip_depth = depth
+                elif skip_depth is None:
+                    if word in ("par", "line"):
+                        buf.append("
+")
+                    elif word == "tab":
+                        buf.append(" ")
+                    elif word == "emdash":
+                        buf.append("?")
+                    elif word == "endash":
+                        buf.append("?")
+                    elif word in ("lquote", "rquote"):
+                        buf.append("'")
+                    elif word in ("ldblquote", "rdblquote"):
+                        buf.append('"')
+        elif ch in "
+":
+            i += 1
+        else:
+            if skip_depth is None:
+                buf.append(ch)
+            i += 1
+
+    text = "".join(buf)
+    for line in text.splitlines():
+        clean = re.sub(r"\s+", " ", line).strip()
+        if clean:
+            out.append((clean, False))
+    return out
+
+
+def read_doc(path):
+    return read_rtf(path) if Path(path).suffix.lower() == ".rtf" else read_docx(path)
+
+
 def read_docx(path):
     d = docx.Document(str(path))
     if d.tables or d.inline_shapes:
@@ -293,7 +389,7 @@ def main():
         path = Path(fn)
         m = re.search(r"(\d+)", path.stem)
         entry = f"Entry {int(m.group(1)):02d}" if m else path.stem
-        paras = read_docx(path)
+        paras = read_doc(path)
 
         dreport = None
         if a.discover or a.discover_json:

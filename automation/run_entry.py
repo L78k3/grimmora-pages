@@ -37,8 +37,8 @@ def find_docx_files(explicit: list[str]) -> list[Path]:
     if not INBOX.exists():
         return []
     return sorted(
-        p for p in INBOX.glob("*.docx")
-        if not p.name.startswith("~$")
+        p for p in INBOX.iterdir()
+        if p.is_file() and p.suffix.lower() in {".docx", ".rtf"} and not p.name.startswith("~$")
     )
 
 
