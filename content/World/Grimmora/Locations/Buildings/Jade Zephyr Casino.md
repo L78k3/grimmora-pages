@@ -77,6 +77,7 @@ Mentioned by locals as a popular game (not personally observed).
 
 ## Our Experience
 
+* **[[Entry 22]] (Scouting the Seedier Quarter):** Was discovered by [[Gage]] while scouting the seedier parts of town for contacts, noting it as a venue where business usually unfolded at night.
 [[Gage]] learned about the casino from a halfling bartender at another establishment ([[Entry 23]]), who mentioned [[Zadhir]]'s presence here and that there might be drugs involved. Initially planning to investigate with [[Temerity]], the party eventually visited together in [[Entry 24]].
 
 ### Arrival & First Impressions

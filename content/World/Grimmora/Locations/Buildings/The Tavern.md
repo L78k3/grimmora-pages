@@ -32,6 +32,9 @@ The tavern is equipped with crystal orbs that can record and replay events. Doub
 
 ## Our Experience
 We have stayed at The Tavern on two separate occasions.
+* **[[Entry 04]] (The Pacing Stranger):** Hosted the party in its common room as [[Temerity]] bellowed for food and confronted a pacing stranger lost in thought.
+* **[[Entry 05]] (Returning Belongings to Gorg):** Was burst into by [[Lavender]], [[Temerity]], and [[Orion]] to return belongings to [[Gorg]], prompting the gnome cook to rush out of the kitchen.
+* **[[Entry 06]] (Shelter Before the Climb):** Welcomed the party back out of the snow to rest before their climb up the mountain.
 
 ### First Visit (Day 4)
 

@@ -34,6 +34,9 @@ Our party infiltrated the mansion using a multi-pronged approach:
 * **Distraction:** [[Temerity]] distracted the front guard with a performance.
 * **Infiltration:** [[Gage]] entered via the balcony and helped disguise [[Theren]] as a servant.
 * **Encounter:** Gage physically tackled a servant into [[Frolot]]'s office to maintain their cover.
+* **[[Entry 16]] (Infiltrating the Manor):** Was infiltrated from the rear by [[Gage]] via a balcony while [[Theren]] searched the unkempt rooms and library before they prepared to descend into the cellar.
+* **[[Entry 17]] (Cold Oven and Blank Servants):** Revealed eerie signs of magic as [[Gage]] found hot food beside a cold oven in the kitchen while blankly staring servants ignored [[Lavender]] at the front door.
+* **[[Entry 18]] (Dawn Departure):** Saw [[Lavender]] frogmarch the party out onto the frost-rimed grounds at sunrise, shortly before they were ambushed outside the manor.
 
 ---
 **Related:** [[Arcadia]], [[Frolot]], [[necromancers]], [[Entry 16]]
