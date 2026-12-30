@@ -49,6 +49,7 @@ Their primary target is the city of **[[Arcadia]]**.
 We have agreed to aid The Displaced in their campaign against [[Arcadia]]. Bromelia presented us with three potential strategies for the assault, including an option to strike "from within," which relies heavily on [[Lavender]]'s family connections.
 
 [[Orion]] has noted that his interests align with The Displaced, as the necromancers are a common enemy of his order.
+* **[[Entry 14]] (Parting of Ways):** Was cited as the group a companion had joined, making a reunion unlikely.
 
 ---
 **Related:** [[Lady Bromelia]], [[The Frost]], [[Arcadia]], [[Entry 11]]
