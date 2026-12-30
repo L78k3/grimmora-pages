@@ -55,7 +55,7 @@ Complete chronological record of Campaign 1 (**50 entries**). Return to [[Campai
 * [[Entry 40]]
 * [[Entry 41]]
 
-## Movement V: Adalens & The Sanctum (Entries 42?50)
+## Movement V: Adalens & The Sanctum (Entries 42+)
 * [[Entry 42]]
 * [[Entry 43]]
 * [[Entry 44]]

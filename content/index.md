@@ -10,9 +10,9 @@ date: 2026-05-02
 > [[Campaigns/Campaign 1/index|Campaign 1]] ? [[Campaigns/Campaign 1/Chronicles/index|Chronicles]] ? [[Campaigns/Campaign 1/NPCs/index|NPCs]] ? [[World/Grimmora/index|World of Grimmora]] ? [[World/Grimmora/Locations/index|Locations]] ? [[World/Grimmora/Items/index|Items]] ? [[World/Grimmora/Organizations/index|Organizations]]
 
 > [!info] State of the Campaign
-> **Current Location:** [[Adalens]], [[Arch-mage's Sanctum|Sanctum]]
-> **Immediate Goal:** Follow the trail of [[Orris Locke]] through the Inner Sanctum after defeating the traitor [[Felix]].
-> **Day:** 32
+> **Current Location:** the temple of Sargonis
+> **Immediate Goal:** Escape the temple and tend to the wounded party members
+> **Day:** 34
 
 ## 👥 The Party
 
