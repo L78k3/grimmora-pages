@@ -6,6 +6,9 @@ date: 2026-05-02
 
 # Grimmora Campaign
 
+> [!tip] Quick Navigation
+> [[Campaigns/Campaign 1/index|Campaign 1]] ? [[Campaigns/Campaign 1/Chronicles/index|Chronicles]] ? [[Campaigns/Campaign 1/NPCs/index|NPCs]] ? [[World/Grimmora/index|World of Grimmora]] ? [[World/Grimmora/Locations/index|Locations]] ? [[World/Grimmora/Items/index|Items]] ? [[World/Grimmora/Organizations/index|Organizations]]
+
 > [!info] State of the Campaign
 > **Current Location:** [[Adalens]], [[Arch-mage's Sanctum|Sanctum]]
 > **Immediate Goal:** Follow the trail of [[Orris Locke]] through the Inner Sanctum after defeating the traitor [[Felix]].
@@ -23,7 +26,7 @@ date: 2026-05-02
 | **[[Anaphel]]** | -- | Celestial | Offspring of [[Auriel]] / Alias: Lyra Frostwinter |
 
 **Companions & Familiars**
-[[Runcible]] • [[Korako]] • [[Chikatika]] • [[Aurius]] • [[Guido]] • [[Brian]]
+[[Runcible]] • [[Korako]] • [[Chikatika]] • [[Aurius]] • [[Guido]] • [[Brian (Squirrel)|Brian]]
 
 ---
 
@@ -71,11 +74,12 @@ date: 2026-05-02
 
 ## 📚 The Chronicles
 
-**Latest Entry:** [[Entry 44]]
+**Latest Entry:** [[Entry 50]]
 
 > [!example]- Recent Chronicle Archive
-> * [[Entry 44]] - The Alchemists' Betrayal
-> * [[Entry 43]] - The Kidnapped Clerk
-> * [[Entry 42]] - Arrival in Adalens & House Mythin
-> * [[Entry 41]] - The Master of Ash's Pursuit
-> * [[Entry 40]] - The Frozen Wraith
+> * [[Entry 50]]
+> * [[Entry 49]]
+> * [[Entry 48]]
+> * [[Entry 47]]
+> * [[Entry 46]]
+> * **[[Campaigns/Campaign 1/Chronicles/index|Browse all 50 Chronicles ?]]**

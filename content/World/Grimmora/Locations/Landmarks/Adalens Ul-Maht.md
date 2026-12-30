@@ -28,7 +28,7 @@ The island floats directly over or adjacent to the city of [[Adalens]], accessib
 Unknown.
 
 ## History & Lore
-Unlike many settlements in [[grimmora-index|Grimmora]], Adalens and its floating counterpart are part of a pre-planned metropolis rather than a settlement that grew organically over time.
+Unlike many settlements in [[World/Grimmora/index|Grimmora]], Adalens and its floating counterpart are part of a pre-planned metropolis rather than a settlement that grew organically over time.
 
 ## Our Experience
 The party first sighted Adalens Ul-Maht as they approached the capital on the *[[Tidecaller (Ship)|Tidecaller]]*. From the water, the floating tower was one of the first visible features of the city skyline. As of [[Entry 42]], the party has not yet travelled onto the island itself.

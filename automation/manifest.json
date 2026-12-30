@@ -1191,12 +1191,6 @@
     "type": "building",
     "aliases": []
   },
-  "Auril's Church": {
-    "stem": "Auril's Church",
-    "path": "World/Grimmora/Locations/Buildings/Auril's Church.md",
-    "type": "building",
-    "aliases": []
-  },
   "Bandit Lake House": {
     "stem": "Bandit Lake House",
     "path": "World/Grimmora/Locations/Buildings/Bandit Lake House.md",
@@ -1374,7 +1368,7 @@
   "Vex Silks": {
     "stem": "Vex Silks",
     "path": "World/Grimmora/Locations/Buildings/Vex Silks.md",
-    "type": "npc",
+    "type": "building",
     "aliases": []
   },
   "Adalens": {

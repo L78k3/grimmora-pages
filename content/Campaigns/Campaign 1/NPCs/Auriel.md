@@ -30,7 +30,7 @@ tags:
 ## Nature & Mythology
 Auriel represents the duality of nature: the harsh, freezing brutality of winter and the pristine, breathtaking beauty of the snow. She values balance above all else, often testing her followers to ensure they possess both the strength to protect others and the wisdom to accept protection themselves.
 
-Recently, her presence in [[grimmora-index|Grimmora]] has waned. Her temples have fallen into disrepair or been actively hidden, and her connection to her celestial children has been severed, leading to theories that she has been trapped or usurped by the rising power of the [[Necromancers]].
+Recently, her presence in [[World/Grimmora/index|Grimmora]] has waned. Her temples have fallen into disrepair or been actively hidden, and her connection to her celestial children has been severed, leading to theories that she has been trapped or usurped by the rising power of the [[Necromancers]].
 
 ## Campaign History
 * **[[Entry 05]] (The Hidden Church):** The party discovered an overgrown [[Auriel's Church]] near [[Mightrest]], hidden by magical vines. [[Lavender]] cleared the desecration and slew an ice troll within.

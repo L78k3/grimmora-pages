@@ -8,6 +8,13 @@ title: Grimmora
 
 Welcome to Grimmora. This is our journey through the world, documented as we explore.
 
+## Browse Grimmora
+* **[[World/Grimmora/Locations/index|All Locations]]** ? Cities, towns, villages, dungeons, landmarks, and buildings
+* **[[World/Grimmora/Regions/index|Regions]]** ? Kingdoms and territories
+* **[[World/Grimmora/Organizations/index|Organizations & Houses]]** ? Guilds, noble houses, and factions
+* **[[World/Grimmora/Items/index|Items & Artifacts]]** ? Relics, clues, and magic items
+* **[[World/Grimmora/Concepts/index|Lore & Concepts]]** ? Worldbuilding, curses, and phenomena
+
 ## Where We've Been
 
 ### [[Avalonean Empire]]
@@ -30,7 +37,7 @@ Regions we've heard about but not yet explored:
 
 ## Our Journey
 
-**Latest:** [[Entry 38|Most Recent Chronicle Entry]]
+**Latest:** [[Entry 50|Most Recent Chronicle Entry]]
 
 **Party Members:** [[Gage]] • [[Lavender]] • [[Temerity]] • [[Theren]] • [[Mary-Ann]] • [[Anaphel]]
 
@@ -55,4 +62,4 @@ Places mentioned but not yet visited:
 
 ---
 
-*This knowledge grows with each adventure. Last updated: [[Entry 38]]*
+*This knowledge grows with each adventure. Last updated: [[Entry 50]]*
