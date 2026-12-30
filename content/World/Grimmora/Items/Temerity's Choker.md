@@ -35,6 +35,7 @@ The choker appears as a physical manifestation of a root from a vision, featurin
 The choker manifested around [[Temerity]]'s neck following a harrowing nightmare while he was unconscious at [[The Snoring Jackal]]. In the vision, he travelled through a deep, silent forest where a gnome-shaped tree entangled him. A freezing voice, sounding like splitting wood, accused him of lying and asked, "Why do you show lies?" before a root strangled him.
 
 * **[[Entry 23]]:** The item first appeared upon [[Temerity]]'s neck after he collapsed from exhaustion.
+* **[[Entry 24]] (Blood-Drinking Thorns):** Drove five thorns into [[Temerity]]'s neck and absorbed the blood from his wounds.
 * **[[Entry 31]]:** The choker's anchoring properties were revealed when it resisted the magical pull of [[Muriel]] at [[Silvanus' Beard]].
 * **[[Entry 41]]:** During the interrogation of [[Lyra Valstrath]], it was noted that the procedure to release [[Auriel]] from the [[Ring of Orris]] is complex and fraught with danger, though the specific relationship between the [[Winter's Core]] and the choker's origin remains an active mystery.
 * **[[Entry 42]] (Sting of a False Name):** When [[Temerity]] lied to the harbour clerk by registering under the alias Diffidence, the choker tightened painfully, though he hid the discomfort.
