@@ -9,11 +9,11 @@ title: Grimmora
 Welcome to Grimmora. This is our journey through the world, documented as we explore.
 
 ## Browse Grimmora
-* **[[World/Grimmora/Locations/index|All Locations]]** ? Cities, towns, villages, dungeons, landmarks, and buildings
-* **[[World/Grimmora/Regions/index|Regions]]** ? Kingdoms and territories
-* **[[World/Grimmora/Organizations/index|Organizations & Houses]]** ? Guilds, noble houses, and factions
-* **[[World/Grimmora/Items/index|Items & Artifacts]]** ? Relics, clues, and magic items
-* **[[World/Grimmora/Concepts/index|Lore & Concepts]]** ? Worldbuilding, curses, and phenomena
+* **[[World/Grimmora/Locations/index|All Locations]]** — Cities, towns, villages, dungeons, landmarks, and buildings
+* **[[World/Grimmora/Regions/index|Regions]]** — Kingdoms and territories
+* **[[World/Grimmora/Organizations/index|Organizations & Houses]]** — Guilds, noble houses, and factions
+* **[[World/Grimmora/Items/index|Items & Artifacts]]** — Relics, clues, and magic items
+* **[[World/Grimmora/Concepts/index|Lore & Concepts]]** — Worldbuilding, curses, and phenomena
 
 ## Where We've Been
 

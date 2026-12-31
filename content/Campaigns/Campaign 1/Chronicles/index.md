@@ -6,7 +6,7 @@ title: The Chronicles
 
 Complete chronological record of Campaign 1 (**50 entries**). Return to [[Campaigns/Campaign 1/index|Campaign 1 Hub]] or [[index|Home]].
 
-## Movement I: The Vanishing at Durvish (Entries 01?09)
+## Movement I: The Vanishing at Durvish (Entries 01–09)
 * [[Entry 01]]
 * [[Entry 02]]
 * [[Entry 03]]
@@ -17,7 +17,7 @@ Complete chronological record of Campaign 1 (**50 entries**). Return to [[Campai
 * [[Entry 08]]
 * [[Entry 09]]
 
-## Movement II: The Frost & The Trial (Entries 10?19)
+## Movement II: The Frost & The Trial (Entries 10–19)
 * [[Entry 10]]
 * [[Entry 11]]
 * [[Entry 12]]
@@ -29,7 +29,7 @@ Complete chronological record of Campaign 1 (**50 entries**). Return to [[Campai
 * [[Entry 18]]
 * [[Entry 19]]
 
-## Movement III: Roads to Avalon & Midward (Entries 20?31)
+## Movement III: Roads to Avalon & Midward (Entries 20–31)
 * [[Entry 20]]
 * [[Entry 21]]
 * [[Entry 22]]
@@ -43,7 +43,7 @@ Complete chronological record of Campaign 1 (**50 entries**). Return to [[Campai
 * [[Entry 30]]
 * [[Entry 31]]
 
-## Movement IV: The Encoded Letters & The Sea (Entries 32?41)
+## Movement IV: The Encoded Letters & The Sea (Entries 32–41)
 * [[Entry 32]]
 * [[Entry 33]]
 * [[Entry 34]]

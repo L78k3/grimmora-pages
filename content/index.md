@@ -7,7 +7,7 @@ date: 2026-05-02
 # Grimmora Campaign
 
 > [!tip] Quick Navigation
-> [[Campaigns/Campaign 1/index|Campaign 1]] ? [[Campaigns/Campaign 1/Chronicles/index|Chronicles]] ? [[Campaigns/Campaign 1/NPCs/index|NPCs]] ? [[World/Grimmora/index|World of Grimmora]] ? [[World/Grimmora/Locations/index|Locations]] ? [[World/Grimmora/Items/index|Items]] ? [[World/Grimmora/Organizations/index|Organizations]]
+> [[Campaigns/Campaign 1/index|Campaign 1]] • [[Campaigns/Campaign 1/Chronicles/index|Chronicles]] • [[Campaigns/Campaign 1/NPCs/index|NPCs]] • [[World/Grimmora/index|World of Grimmora]] • [[World/Grimmora/Locations/index|Locations]] • [[World/Grimmora/Items/index|Items]] • [[World/Grimmora/Organizations/index|Organizations]]
 
 > [!info] State of the Campaign
 > **Current Location:** the temple of Sargonis

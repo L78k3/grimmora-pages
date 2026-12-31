@@ -85,7 +85,7 @@ We discovered this hidden church during our travels in [[The Frost]]. The magica
 When we attempted to investigate, an [[Ice Troll]] emerged from the church, forcing us into combat. The creature's presence suggests the location is either cursed or actively defended by Auriel's magic.
 
 The combination of predatory vines, the ice troll guardian, and signs of mysterious maintenance made this one of the more unsettling discoveries in our northern journey.
-* **[[Entry 05]] (Overgrown Yet Tended):** Was spotted by [[Temerity]] near the village ? overgrown with plants yet mysteriously well-tended.
+* **[[Entry 05]] (Overgrown Yet Tended):** Was spotted by [[Temerity]] near the village — overgrown with plants yet mysteriously well-tended.
 * **[[Entry 19]] (The Restored Altar):** Had its restored altar north-west of [[Mightrest]] recounted to the party's allies.
 
 ## Theological Significance
