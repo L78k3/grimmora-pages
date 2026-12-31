@@ -4,6 +4,15 @@ type: world_index
 tags:
   - world
   - vanestra
+
+## Map of the Kingdom of Vanestra
+
+![[Vanestra.JPG]]
+
+> [!note] Map Key
+> * **White labels:** Territories and settlements within the **Kingdom of Vanestra**.
+> * **Red labels:** Territories and settlements **outside** the kingdom.
+
 ---
 
 # The World of Vanestra
