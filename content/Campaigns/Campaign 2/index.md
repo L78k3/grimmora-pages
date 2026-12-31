@@ -38,5 +38,5 @@ tags:
 * **[[Campaigns/Campaign 2/Characters/index|Characters]]** — Party dossiers, combat modules, and character sheets.
 * **Sessions:** [[Session 20261108]]
 * **Active Quests:** [[The Daggatt Lighthouse]]
-* **Key NPCs:** [[Master Drev]], [[Bishop Greggan]], [[Daggatt Jail Survivor]], [[Brick]], [[The Predecessor]], [[The Mentor]]
+* **Key NPCs:** [[Master Drev]], [[Bishop Greggan]], [[Nell]], [[Brick]], [[The Predecessor]], [[The Mentor]]
 * **Extracts:** [[Gwilym Prologue]]

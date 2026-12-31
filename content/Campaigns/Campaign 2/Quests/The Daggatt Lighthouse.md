@@ -1,7 +1,7 @@
 ---
 status: active
 completed: No
-notes: Initiated by information provided by the "[[Daggatt Jail Survivor]]" who was praying to the Tempest Gods.
+notes: Initiated by information provided by the "[[Nell]]" who was praying to the Tempest Gods.
 tags:
   - quest
 ---
@@ -17,7 +17,7 @@ The coastal town of Daggatt has been slaughtered, and its lighthouse has gone da
 
 ## Notes
 The party was en route to investigate the lighthouse before getting sidetracked by the bear attack at [[Master Drev's Tower]]. 
-Initiated by information provided by the [[Daggatt Jail Survivor]].
+Initiated by information provided by the [[Nell]].
 
 ---
 
@@ -30,5 +30,5 @@ Initiated by information provided by the [[Daggatt Jail Survivor]].
 - Unknown. 
 
 ## Relevant NPCs
-- [[Daggatt Jail Survivor]]
+- [[Nell]]
 - [[Master Drev]] (Proximity)
