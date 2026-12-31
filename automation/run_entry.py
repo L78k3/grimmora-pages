@@ -17,6 +17,7 @@ Usage:
 from __future__ import annotations
 
 import argparse
+import re
 import shutil
 import subprocess
 import sys
@@ -58,25 +59,30 @@ def ask_yes_no(prompt: str, default: bool = False) -> bool:
         return default
     return ans in {"y", "yes"}
 
-
-
-def audit_vault() -> int:
-    """Check content/ for empty files, unclosed YAML frontmatter, and mojibake."""
+def audit_vault(campaign: str = "Campaign 1") -> int:
+    """Check content/ for empty files, unclosed YAML, mojibake, and ambiguous Entry links."""
     root = VAULT / "content"
     moj = re.compile(
         r"\ufffd"
         r"|\u00e2\u20ac[\u2013\u2014\u2018\u2019\u201c\u201d\u2022\u2026]"
         r"|\u00c3[\u0080-\u00bf]"
     )
+    bare_entry = re.compile(r"\[\[Entry \d+(?:\|[^\]]+)?\]\]")
     bad: list[str] = []
     for f in sorted(root.rglob("*.md")):
+        rel = f.relative_to(VAULT).as_posix()
         raw = f.read_text(encoding="utf-8-sig", errors="replace")
         if not raw.strip():
-            bad.append(f"EMPTY: {f.relative_to(VAULT)}")
+            bad.append(f"EMPTY: {rel}")
         if raw.startswith("---") and raw.count("---") < 2:
-            bad.append(f"YAML: {f.relative_to(VAULT)}")
+            bad.append(f"YAML: {rel}")
         if moj.search(raw):
-            bad.append(f"MOJIBAKE: {f.relative_to(VAULT)}")
+            bad.append(f"MOJIBAKE: {rel}")
+        if campaign == "Campaign 2" and (
+            rel.startswith("content/Campaigns/Campaign 2/") or rel.startswith("content/World/Vanestra/")
+        ):
+            if bare_entry.search(raw):
+                bad.append(f"BARE_ENTRY_LINK: {rel}")
     if bad:
         print("\n".join(bad))
         return 1
@@ -143,16 +149,20 @@ def main() -> None:
 
     if not args.no_audit:
         print("\n=== POST-PUBLISH AUDIT ===")
-        if audit_vault() != 0:
+        if audit_vault(args.campaign) != 0:
             sys.exit("Audit failed; skipping push so you can fix the vault first.")
 
     if do_push:
         rc = run_cmd(["git", "add", "-A"])
         if rc != 0:
             sys.exit(rc)
-        rc = run_cmd(["git", "commit", "-m", f"Ingest {args.campaign} chronicle"])
-        if rc != 0:
-            sys.exit(rc)
+        staged = subprocess.run(["git", "diff", "--cached", "--quiet"], cwd=VAULT)
+        if staged.returncode != 0:
+            rc = run_cmd(["git", "commit", "-m", f"Ingest {args.campaign} chronicle"])
+            if rc != 0:
+                sys.exit(rc)
+        else:
+            print("No staged changes to commit.")
         rc = run_cmd(["git", "push", "origin", "v4"])
         if rc != 0:
             sys.exit(rc)
