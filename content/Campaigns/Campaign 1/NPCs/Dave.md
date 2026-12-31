@@ -1,5 +1,7 @@
 ---
 title: Dave
+aliases:
+  - "Bandit Captain (Dave)"
 type: npc
 race: Humanoid
 class: Bandit

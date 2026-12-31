@@ -19,7 +19,7 @@ Directory of deities, allies, antagonists, and companions encountered in Campaig
 * [[Runcible]]
 
 ## Antagonists (14)
-* [[Bandit Captain (Dave)]]
+* [[Dave]]
 * [[Brian]]
 * [[Bridgeport Mason]]
 * [[Dave]]

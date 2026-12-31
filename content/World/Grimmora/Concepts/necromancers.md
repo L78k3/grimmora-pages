@@ -1,1 +1,10 @@
-Magic users who specialize in death magic. The innkeeper's wife mentioned that her husband had allowed necromancers to [[Entry 01#^27aa8c|stay at the inn]].
+---
+title: Necromancers
+tags:
+  - concept
+  - redirect
+---
+
+# Necromancers
+
+See [[World/Grimmora/Organizations/Necromancers|Necromancers (Organization)]] for the canonical entry.
