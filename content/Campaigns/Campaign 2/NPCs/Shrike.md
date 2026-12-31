@@ -21,7 +21,7 @@ tags:
 > **Status:** Alive
 
 ## Biography & Personality
-**Shrike** is a gnome Queen's Ranger from a wealthy and prominent family whose business takes them across the world. His family had roots in?or were staying in?[[Daggatt]], and most, if not all, were killed in the attack on the town.
+**Shrike** is a gnome Queen's Ranger from a wealthy and prominent family whose business takes them across the world. His family had roots in—or were staying in—[[Daggatt]], and most, if not all, were killed in the attack on the town.
 
 He is occasionally accompanied by a recalcitrant dire-badger with whom he currently has a "disagreement."
 

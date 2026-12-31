@@ -11,7 +11,7 @@ tags:
 # Hjemmen
 
 ## What We Know
-Hjemmen is a large port town located to the northwest of [[Master Drev's Tower]]. It is [[Gwilym]]'s birthplace and the site of the brutal Inquisitor sweeps that defined his childhood. Home to folks of all walks of life?rich and poor, law-abiding and otherwise?it requires the correct paperwork and permits to pass in and out of the town.
+Hjemmen is a large port town located to the northwest of [[Master Drev's Tower]]. It is [[Gwilym]]'s birthplace and the site of the brutal Inquisitor sweeps that defined his childhood. Home to folks of all walks of life—rich and poor, law-abiding and otherwise—it requires the correct paperwork and permits to pass in and out of the town.
 
 ## Character
 The general feel is oppressive and paranoid. Due to the presence of Bishop Greggan, the town is heavily policed by the [[Disciples of War]]. Citizens keep their heads down, and worshippers of unofficial deities rely heavily on secret symbols to communicate.

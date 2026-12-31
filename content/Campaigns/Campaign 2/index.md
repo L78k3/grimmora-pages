@@ -11,7 +11,7 @@ tags:
 # A Modern Magical Prometheus
 
 > [!abstract] Campaign Overview
-> Set in the world of [[World/Vanestra/index|Vanestra]], where [[The Triumvirate]] tightly polices magic and dissidents. The party?[[Edek|Edek Firehelm]], [[Gwilym|Gwilym Lackmount]], and [[Onyx]]?began their journey on the road from [[Hjemmen]] to [[Daggatt]], uncovering a slaughtered town and a bear attack at [[Master Drev's Tower]].
+> Set in the world of [[World/Vanestra/index|Vanestra]], where [[The Triumvirate]] tightly polices magic and dissidents. The party—[[Edek|Edek Firehelm]], [[Gwilym|Gwilym Lackmount]], and [[Onyx]]—began their journey on the road from [[Hjemmen]] to [[Daggatt]], uncovering a slaughtered town and a bear attack at [[Master Drev's Tower]].
 
 ---
 
@@ -25,17 +25,17 @@ tags:
 
 ## The Party
 
-* **[[Edek|Edek Firehelm]]** ? Hill Dwarf Barbarian 2 *(Suzanne)*
-* **[[Gwilym|Gwilym Lackmount]]** ? Human Wizard (Abjuration) 2 *(Luke)*
-* **[[Onyx]]** ? Hexblood Sorcerer (Wild Magic) *(Emily)*
-* **[[Mystery Man]]** ? Wood Elf Ranger *(Paul)*
-* **[[Jasper|Jasper Copperwind]]** ? Human Cleric *(Kit)*
+* **[[Edek|Edek Firehelm]]** — Hill Dwarf Barbarian 2 *(Suzanne)*
+* **[[Gwilym|Gwilym Lackmount]]** — Human Wizard (Abjuration) 2 *(Luke)*
+* **[[Onyx]]** — Hexblood Sorcerer (Wild Magic) *(Emily)*
+* **[[Mystery Man]]** — Wood Elf Ranger *(Paul)*
+* **[[Jasper|Jasper Copperwind]]** — Human Cleric *(Kit)*
 
 ---
 
 ## Campaign Archives
 
-* **[[Campaigns/Campaign 2/Characters/index|Characters]]** ? Party dossiers, combat modules, and character sheets.
+* **[[Campaigns/Campaign 2/Characters/index|Characters]]** — Party dossiers, combat modules, and character sheets.
 * **Sessions:** [[Session 20261108]]
 * **Active Quests:** [[The Daggatt Lighthouse]]
 * **Key NPCs:** [[Master Drev]], [[Bishop Greggan]], [[Daggatt Jail Survivor]], [[Brick]], [[The Predecessor]], [[The Mentor]]

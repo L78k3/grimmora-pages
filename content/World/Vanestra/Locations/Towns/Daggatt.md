@@ -46,4 +46,4 @@ The town was recently slaughtered, with bodies scattered across the streets and 
 * **[[Session 20261108]]:** After clearing out beast scavengers, the party discovered survivors in the governor's jail and sent [[Nell]] and her two children toward [[Bakkar]] before heading toward the darkened lighthouse.
 
 **Region:** [[The Kingdom of Venestra]]
-**Related Locations:** [[Master Drev's Tower]] ? [[Hjemmen]] ? [[Dessany]] ? [[Alitrestan]]
+**Related Locations:** [[Master Drev's Tower]] • [[Hjemmen]] • [[Dessany]] • [[Alitrestan]]
