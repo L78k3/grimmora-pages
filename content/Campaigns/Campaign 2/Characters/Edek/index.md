@@ -25,3 +25,17 @@ cssclasses: [dashboard]
 * [[Edek Inventory|🎒 Inventory]]
 * [[Edek|📜 Biography & Lore]]
 * **Latest Sheet:** [sheet20261108.pdf](Sheet%20Archives/sheet20261108.pdf)
+
+## Archived Character Sheets (Mockup A ? Expandos)
+
+> [!abstract]- Sheet Archive ? 2026-12-13 (Latest)
+> * [Download PDF](Sheet%20Archives/sheet20261213.pdf)
+> * ![[Sheet Archives/sheet20261213-p1.webp]]
+
+> [!abstract]- Sheet Archive ? 2026-11-08
+> * [Download PDF](Sheet%20Archives/sheet20261108.pdf)
+> * ![[Sheet Archives/sheet20261108-p1.webp]]
+
+> [!abstract]- Sheet Archive ? 2026-10-31
+> * [Download PDF](Sheet%20Archives/sheet20261031.pdf)
+> * ![[Sheet Archives/sheet20261031-p1.webp]]
