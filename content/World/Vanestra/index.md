@@ -35,3 +35,6 @@ Welcome to **Vanestra** — the setting for [[Campaigns/Campaign 2/index|Campaig
 * **[[Disciples of War]]** — Martial faction operating in Vanestra.
 * **[[Royal Guard]]** — Military force of the kingdom.
 * **[[The Wizards]]** — Arcane collective tolerated by the Triumvirate.
+
+## Lore & Concepts
+* **[[World/Vanestra/Concepts/Dragons|Dragons]]** ? Reclusive beasts categorized by environment, including forest dragons.

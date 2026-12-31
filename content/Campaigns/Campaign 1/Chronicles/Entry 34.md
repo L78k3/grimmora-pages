@@ -92,7 +92,7 @@ Temerity appeals to the menagerie. He asks them to try tracking down any other c
 
 As the menagerie wanders, they see crew searching for a demon rabbit. Runcible sends this back to Theren.
 
-Lavender kneels beside the bed and uses [lay on hands](https://2014.5e.tools/classes.html#paladin_phb,state:feature=s0-0~ishideoutline=b1) on the elf. Temerity also lays hands on the elf. The elf stirs a little. She begins to wake. She tries to speak but cannot. Gage uses [detect thoughts](detect thoughtshttps://2014.5e.tools/spells.html#detect%20thoughts_phb). He sees the word [[Adalens]], the name [[Elara]], a connection to guards of some kind/ruling people of [[Durvish City]]. He sees her going to dinner. He sees a figure trying hard to hide their face.
+Lavender kneels beside the bed and uses [lay on hands](https://2014.5e.tools/classes.html#paladin_phb,state:feature=s0-0~ishideoutline=b1) on the elf. Temerity also lays hands on the elf. The elf stirs a little. She begins to wake. She tries to speak but cannot. Gage uses [detect thoughts]([detect thoughts](https://2014.5e.tools/spells.html)#detect%20thoughts_phb). He sees the word [[Adalens]], the name [[Elara]], a connection to guards of some kind/ruling people of [[Durvish City]]. He sees her going to dinner. He sees a figure trying hard to hide their face.
 
 He probes deeper. Before succumbing to the curse, she was thinking of going to Durvish City to deliver her current letters, pick up more and then deliver them to Adalens. He finds that her name is [[Loraleia]].
 
