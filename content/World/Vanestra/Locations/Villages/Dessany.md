@@ -1,7 +1,7 @@
 ---
 title: Dessany
 type: village
-region: "[[The Kingdom of Venestra]]"
+region: "[[World/Vanestra/index|Vanestra]]"
 population: Unknown
 tags:
   - location/village
@@ -24,4 +24,4 @@ Dessany is a small village situated on an island off the coast near [[Daggatt]],
 Take the right-hand fork across the grassy moors near [[Daggatt]] and cross the bridge over the narrow channel.
 
 ## Our Experience
-* **[[Entry 01]] (First mention):** Spotted across the bay as the party approached [[Daggatt]].
+* **[[Campaigns/Campaign 2/Chronicles/Entry 01|Entry 01]] (First mention):** Spotted across the bay as the party approached [[Daggatt]].

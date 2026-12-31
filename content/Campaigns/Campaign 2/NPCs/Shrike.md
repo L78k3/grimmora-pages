@@ -26,7 +26,7 @@ tags:
 He is occasionally accompanied by a recalcitrant dire-badger with whom he currently has a "disagreement."
 
 ## Campaign History
-* **[[Entry 01]]:** Approached [[Edek]] and [[Gwilym]] at the [[Hjemmen]] notice board to hire blades for the journey to [[Daggatt]], and recruited [[Onyx]] (as Blanca) and [[Jasper]] along the road. After finding most of his family dead in the ruins, he paid the party 20 gold pieces each and asked for their continued help to uncover what happened and avenge his family.
+* **[[Campaigns/Campaign 2/Chronicles/Entry 01|Entry 01]]:** Approached [[Edek]] and [[Gwilym]] at the [[Hjemmen]] notice board to hire blades for the journey to [[Daggatt]], and recruited [[Onyx]] (as Blanca) and [[Jasper]] along the road. After finding most of his family dead in the ruins, he paid the party 20 gold pieces each and asked for their continued help to uncover what happened and avenge his family.
 
 ## Notable Equipment
 * Longbow

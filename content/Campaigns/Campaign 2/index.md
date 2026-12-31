@@ -18,7 +18,7 @@ tags:
 ## Narrative Movements
 
 ### Movement I: The Road to Daggatt
-* **[[Entry 01]]:** Hired by [[Shrike]] in [[Hjemmen]], met [[Mystery Man]] and [[Jasper]] on the road, uncovered the destruction of [[Daggatt]], and fought off bears at [[Master Drev's Tower]].
+* **[[Campaigns/Campaign 2/Chronicles/Entry 01|Entry 01]]:** Hired by [[Shrike]] in [[Hjemmen]], met [[Mystery Man]] and [[Jasper]] on the road, uncovered the destruction of [[Daggatt]], and fought off bears at [[Master Drev's Tower]].
 * **[[Session 20261108]]:** Repelled a goblin ambush on the road from [[Hjemmen]], found [[Daggatt]] slaughtered, and fought off two brown bears attacking [[Master Drev's Tower]], leaving [[Master Drev]] unconscious.
 
 ---

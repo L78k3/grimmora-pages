@@ -37,7 +37,7 @@ He is deeply grieving the loss of his previous apprentice, who was killed in sus
 ## Campaign History
 * **Pre-Campaign:** Cast a scrying spell that distracted [[Gwilym]] during an Inquisitor sweep in [[Hjemmen]], leading to the boy's capture. Intervened to claim Gwilym as his apprentice.
 * **[[Session 20261108]]:** Found unconscious on the floor of [[Master Drev's Tower]] after the party defeated two brown bears breaking down his front door.
-* **[[Entry 01]] (The Unconscious Master):** Master Drev lies unconscious on the floor, his fate unknown, as the party enters his tower after dispatching the bears.
+* **[[Campaigns/Campaign 2/Chronicles/Entry 01|Entry 01]] (The Unconscious Master):** Master Drev lies unconscious on the floor, his fate unknown, as the party enters his tower after dispatching the bears.
 
 ## Key Relationships
 * **[[Gwilym|Gwilym Lackmount]]:** His current apprentice. Drev resents him and treats him as a by-the-book stooge, but relies on him to scout nearby towns for rare texts.

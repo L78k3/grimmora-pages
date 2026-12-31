@@ -1,7 +1,7 @@
 ---
 title: The Wizards
 type: organization
-region: "[[The Kingdom of Venestra]]"
+region: "[[World/Vanestra/index|Vanestra]]"
 tags:
   - organization
 ---

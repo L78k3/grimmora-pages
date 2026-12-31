@@ -33,7 +33,7 @@ Taking the physical form of a massive, scruffy Great Horned Owl, Brick is comple
 
 ## Campaign History
 * **Pre-Campaign:** Summoned by [[Gwilym]] to assist in his double life, scouting ahead during excursions to nearby towns.
-* **[[Entry 01]] (Ominous Scout):** Brick scouts ahead and hears strange sounds on the way to [[Daggatt|Daggart]], warning the party to stay on guard.
+* **[[Campaigns/Campaign 2/Chronicles/Entry 01|Entry 01]] (Ominous Scout):** Brick scouts ahead and hears strange sounds on the way to [[Daggatt|Daggart]], warning the party to stay on guard.
 
 ## Key Relationships
 * **[[Gwilym]]:** His summoner. Brick assists him in his dangerous endeavors, though seemingly with great reluctance and annoyance.

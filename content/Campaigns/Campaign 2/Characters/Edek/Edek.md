@@ -28,4 +28,4 @@ Edek's background as a Soldier grants her a recognized military rank. Soldiers l
 * **The Triumvirate:** Edek has listed The Triumvirate as an allied organization.
 
 ## Campaign History
-* **[[Entry 01]]:** Hired by [[Shrike]] in [[Hjemmen]] to travel to [[Daggatt]]. Revealed she is the governor's daughter, sister to [[Lord Bresden]], and a former sergeant of the [[Royal Guard]]. Fought goblins and giant wasps on the road, investigated the ruins and [[Lord Kitainu]]'s manor, helped release [[Nell]] (with her daughters) and [[Eelan]], and fought two brown bears at [[Master Drev's Tower]].
+* **[[Campaigns/Campaign 2/Chronicles/Entry 01|Entry 01]]:** Hired by [[Shrike]] in [[Hjemmen]] to travel to [[Daggatt]]. Revealed she is the governor's daughter, sister to [[Lord Bresden]], and a former sergeant of the [[Royal Guard]]. Fought goblins and giant wasps on the road, investigated the ruins and [[Lord Kitainu]]'s manor, helped release [[Nell]] (with her daughters) and [[Eelan]], and fought two brown bears at [[Master Drev's Tower]].

@@ -29,7 +29,7 @@ tags:
 
 ## Campaign History
 
-* **[[Entry 01]] (First appearance):**
+* **[[Campaigns/Campaign 2/Chronicles/Entry 01|Entry 01]] (First appearance):**
   > She reveals her brother is Lord Bresden and that she was a sergeant of the Royal Guard. She's had to prove herself over aand over again over her brothers in her patriarchal family.
 
 ## Key Relationships

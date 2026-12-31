@@ -1,7 +1,7 @@
 ---
 title: Daggatt
 type: town
-region: "[[The Kingdom of Venestra]]"
+region: "[[World/Vanestra/index|Vanestra]]"
 population: Severely Depleted (formerly ~800)
 tags:
   - location/town
@@ -42,8 +42,8 @@ The town was recently slaughtered, with bodies scattered across the streets and 
 * **Nearby (Island):** [[Dessany]]
 
 ## Our Experience
-* **[[Entry 01]]:** The party arrived to find Daggatt in ruins, cleared out scavengers, investigated the collapsed chapel and [[Lord Kitainu]]'s manor, and released [[Nell]] (with her daughters) and [[Eelan]] from the cellar cells.
+* **[[Campaigns/Campaign 2/Chronicles/Entry 01|Entry 01]]:** The party arrived to find Daggatt in ruins, cleared out scavengers, investigated the collapsed chapel and [[Lord Kitainu]]'s manor, and released [[Nell]] (with her daughters) and [[Eelan]] from the cellar cells.
 * **[[Session 20261108]]:** After clearing out beast scavengers, the party discovered survivors in the governor's jail and sent [[Nell]] and her two children toward [[Bakkar]] before heading toward the darkened lighthouse.
 
-**Region:** [[The Kingdom of Venestra]]
+**Region:** The Kingdom of Vanestra
 **Related Locations:** [[Master Drev's Tower]] • [[Hjemmen]] • [[Dessany]] • [[Alitrestan]]

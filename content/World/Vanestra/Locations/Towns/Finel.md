@@ -1,7 +1,7 @@
 ---
 title: Finel
 type: town
-region: "[[The Kingdom of Venestra]]"
+region: "[[World/Vanestra/index|Vanestra]]"
 population: Unknown
 tags:
   - location/town

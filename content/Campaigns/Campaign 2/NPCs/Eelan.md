@@ -21,4 +21,4 @@ tags:
 **Eelan** is a half-elf adolescent who was arrested and locked in the second cell beneath [[Lord Kitainu]]'s manor in [[Daggatt]] for graffiti vandalism done on a dare to insult the governor.
 
 ## Campaign History
-* **[[Entry 01]]:** Found dehydrated and terrified in the governor's cellar. After being freed by the party alongside [[Nell]] and her daughters, he opted to stay with the party.
+* **[[Campaigns/Campaign 2/Chronicles/Entry 01|Entry 01]]:** Found dehydrated and terrified in the governor's cellar. After being freed by the party alongside [[Nell]] and her daughters, he opted to stay with the party.

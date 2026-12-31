@@ -1,7 +1,7 @@
 ---
 title: Dragons
 type: concept
-region: "[[The Kingdom of Venestra]]"
+region: "[[World/Vanestra/index|Vanestra]]"
 tags:
   - concept
   - lore
@@ -13,4 +13,4 @@ tags:
 Though dragons are typically very reclusive beasts, they are incredibly dangerous once roused to violence. They are categorised by their environment—for example, a **forest dragon** has dark green scales and small wings.
 
 ## Encounters
-* **[[Entry 01]]:** A rhino-sized forest dragon approached the party's camp during [[Onyx]]'s night watch, spoke with her via *Message*, warned that there was danger in [[Daggatt]] for everyone—including itself—and departed.
+* **[[Campaigns/Campaign 2/Chronicles/Entry 01|Entry 01]]:** A rhino-sized forest dragon approached the party's camp during [[Onyx]]'s night watch, spoke with her via *Message*, warned that there was danger in [[Daggatt]] for everyone—including itself—and departed.

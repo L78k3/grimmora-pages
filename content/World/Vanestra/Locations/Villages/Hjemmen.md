@@ -1,7 +1,7 @@
 ---
 title: Hjemmen
 type: village
-region: "[[The Kingdom of Venestra]]"
+region: "[[World/Vanestra/index|Vanestra]]"
 population: Unknown
 tags:
   - location/village
@@ -34,7 +34,7 @@ The general feel is oppressive and paranoid. Due to the presence of Bishop Gregg
 Travel northwest from [[Master Drev's Tower]] for several hours, or a day and a half's walk north from [[Daggatt]].
 
 ## Our Experience
-* **[[Entry 01]]:** [[Edek]] and [[Gwilym]] were hired by [[Shrike]] at the town square notice board to travel south to [[Daggatt]].
+* **[[Campaigns/Campaign 2/Chronicles/Entry 01|Entry 01]]:** [[Edek]] and [[Gwilym]] were hired by [[Shrike]] at the town square notice board to travel south to [[Daggatt]].
 * **[[Session 20261108]]:** The party departed from Hjemmen. On the road south toward [[Daggatt]], the party was ambushed by and defeated a squad of goblins.
 
-**Region:** [[The Kingdom of Venestra]]
+**Region:** The Kingdom of Vanestra
