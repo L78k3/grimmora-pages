@@ -784,12 +784,6 @@
     "type": "npc",
     "aliases": []
   },
-  "Master Drev": {
-    "stem": "Master Drev",
-    "path": "Campaigns/Campaign 2/Characters/NPCs/Master Drev.md",
-    "type": "npc",
-    "aliases": []
-  },
   "The Mentor": {
     "stem": "The Mentor",
     "path": "Campaigns/Campaign 2/Characters/NPCs/The Mentor.md",
@@ -808,15 +802,57 @@
     "type": "pc",
     "aliases": []
   },
+  "Bren": {
+    "stem": "Bren",
+    "path": "Campaigns/Campaign 2/NPCs/Bren.md",
+    "type": "npc",
+    "aliases": []
+  },
   "Daggatt Jail Survivor": {
     "stem": "Daggatt Jail Survivor",
     "path": "Campaigns/Campaign 2/NPCs/Daggatt Jail Survivor.md",
     "type": "npc",
     "aliases": []
   },
+  "Eelan": {
+    "stem": "Eelan",
+    "path": "Campaigns/Campaign 2/NPCs/Eelan.md",
+    "type": "npc",
+    "aliases": []
+  },
   "Jasper (Cleric)": {
     "stem": "Jasper (Cleric)",
     "path": "Campaigns/Campaign 2/NPCs/Jasper (Cleric).md",
+    "type": "npc",
+    "aliases": []
+  },
+  "Lord Bresden": {
+    "stem": "Lord Bresden",
+    "path": "Campaigns/Campaign 2/NPCs/Lord Bresden.md",
+    "type": "npc",
+    "aliases": []
+  },
+  "Lord Kitainu": {
+    "stem": "Lord Kitainu",
+    "path": "Campaigns/Campaign 2/NPCs/Lord Kitainu.md",
+    "type": "npc",
+    "aliases": []
+  },
+  "Master Drev": {
+    "stem": "Master Drev",
+    "path": "Campaigns/Campaign 2/NPCs/Master Drev.md",
+    "type": "npc",
+    "aliases": []
+  },
+  "Nell": {
+    "stem": "Nell",
+    "path": "Campaigns/Campaign 2/NPCs/Nell.md",
+    "type": "npc",
+    "aliases": []
+  },
+  "Shrike": {
+    "stem": "Shrike",
+    "path": "Campaigns/Campaign 2/NPCs/Shrike.md",
     "type": "npc",
     "aliases": []
   },
@@ -1734,6 +1770,26 @@
     "type": "unknown",
     "aliases": []
   },
+  "Death": {
+    "stem": "Death",
+    "path": "World/Vanestra/Concepts/Death.md",
+    "type": "concept",
+    "aliases": []
+  },
+  "Umberly": {
+    "stem": "Umberly",
+    "path": "World/Vanestra/Concepts/Umberly.md",
+    "type": "deity",
+    "aliases": []
+  },
+  "Coral Wanderer (Ship)": {
+    "stem": "Coral Wanderer (Ship)",
+    "path": "World/Vanestra/Locations/Buildings/Coral Wanderer (Ship).md",
+    "type": "building",
+    "aliases": [
+      "Coral Wanderer"
+    ]
+  },
   "Master Drev's Tower": {
     "stem": "Master Drev's Tower",
     "path": "World/Vanestra/Locations/Buildings/Master Drev's Tower.md",
@@ -1746,10 +1802,24 @@
     "type": "town",
     "aliases": []
   },
+  "Bakkar": {
+    "stem": "Bakkar",
+    "path": "World/Vanestra/Locations/Towns/Bakkar.md",
+    "type": "town",
+    "aliases": [
+      "Buckar"
+    ]
+  },
   "Daggatt": {
     "stem": "Daggatt",
     "path": "World/Vanestra/Locations/Towns/Daggatt.md",
     "type": "town",
+    "aliases": []
+  },
+  "Dessany": {
+    "stem": "Dessany",
+    "path": "World/Vanestra/Locations/Villages/Dessany.md",
+    "type": "village",
     "aliases": []
   },
   "Hjemmen": {
@@ -1761,6 +1831,12 @@
   "Disciples of War": {
     "stem": "Disciples of War",
     "path": "World/Vanestra/Organizations/Disciples of War.md",
+    "type": "organization",
+    "aliases": []
+  },
+  "Royal Guard": {
+    "stem": "Royal Guard",
+    "path": "World/Vanestra/Organizations/Royal Guard.md",
     "type": "organization",
     "aliases": []
   },
