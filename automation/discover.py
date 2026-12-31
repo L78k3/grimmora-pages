@@ -177,14 +177,29 @@ def near_matches(names, ents, limit=5):
 
 
 def first_sentence(text, name):
-    """The first sentence mentioning `name`, copied exactly (long ones are cut to a window)."""
+    """First sentence mentioning `name` (skipping title abbreviations, expanding short snippets for context)."""
     nt = review.norm(text)
     m = word_re(review.norm(name)).search(nt)
     if not m:
         return ""
-    bounds = [0] + [x.end() for x in re.finditer(r"[.!?][\"\u201d\u2019']?\s+|\n+", text)] + [len(text)]
+    abbr = r"(?<!\bMr)(?<!\bMrs)(?<!\bMs)(?<!\bDr)(?<!\bSt)(?<!\bSgt)(?<!\bCapt)(?<!\bLt)(?<!\bGen)(?<!\bRev)"
+    pat = abbr + r"[.!?][\"\u201d\u2019']?\s+|\n+"
+    raw_bounds = [x.end() for x in re.finditer(pat, text) if not (m.start() < x.end() < m.end())]
+    bounds = [0] + raw_bounds + [len(text)]
     k = max(i for i in range(len(bounds) - 1) if bounds[i] <= m.start())
-    s, e = bounds[k], bounds[k + 1]
+    lo, hi = k, k + 1
+    # Expand within the same paragraph if the single sentence is too short for context
+    while (bounds[hi] - bounds[lo]) < 140:
+        expanded = False
+        if hi + 1 < len(bounds) and "\n" not in text[bounds[hi] - 2:bounds[hi]] and (bounds[hi + 1] - bounds[lo]) <= 320:
+            hi += 1
+            expanded = True
+        elif lo > 0 and "\n" not in text[bounds[lo] - 2:bounds[lo]] and (bounds[hi] - bounds[lo - 1]) <= 320:
+            lo -= 1
+            expanded = True
+        if not expanded:
+            break
+    s, e = bounds[lo], bounds[hi]
     if e - s > 320:
         s2 = max(s, m.start() - 140)
         e2 = min(e, m.end() + 140)
