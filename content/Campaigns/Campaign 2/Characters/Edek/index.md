@@ -24,4 +24,4 @@ cssclasses: [dashboard]
 * [[Edek Skills|📜 Attributes & Skills]]
 * [[Edek Inventory|🎒 Inventory]]
 * [[Edek|📜 Biography & Lore]]
-* **Latest Sheet:** [[sheet20261108.pdf]]
+* **Latest Sheet:** [sheet20261108.pdf](Sheet%20Archives/sheet20261108.pdf)

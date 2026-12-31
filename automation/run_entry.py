@@ -93,6 +93,11 @@ def find_missing_wikilinks(campaign: str = "Campaign 1") -> list[str]:
     """Return missing wikilinks (excl. embeds/assets) for the campaign scope."""
     content = VAULT / "content"
     valid: set[str] = set()
+    for asset in content.rglob("*"):
+        if asset.is_file() and asset.suffix.lower() != ".md":
+            valid.add(asset.relative_to(content).as_posix().lower())
+            valid.add(asset.name.lower())
+
     for md in content.rglob("*.md"):
         rel = md.relative_to(content).as_posix().removesuffix(".md").lower()
         valid.add(rel)
