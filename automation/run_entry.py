@@ -89,6 +89,47 @@ def audit_vault(campaign: str = "Campaign 1") -> int:
     print("AUDIT OK: 0 issues")
     return 0
 
+def find_missing_wikilinks(campaign: str = "Campaign 1") -> list[str]:
+    """Return missing wikilinks (excl. embeds/assets) for the campaign scope."""
+    content = VAULT / "content"
+    valid: set[str] = set()
+    for md in content.rglob("*.md"):
+        rel = md.relative_to(content).as_posix().removesuffix(".md").lower()
+        valid.add(rel)
+        valid.add(md.stem.lower())
+        raw = md.read_text(encoding="utf-8-sig", errors="replace")
+        fm = re.match(r"^---\s*\n(.*?)\n---", raw, flags=re.S)
+        if fm:
+            for m in re.finditer(r"(?m)^title:\s*[\"\']?(.+?)[\"\']?\s*$", fm.group(1)):
+                valid.add(m.group(1).strip().lower())
+            ab = re.search(r"(?ms)^aliases:\s*\n((?:\s*-\s*.+\n)+)", fm.group(1))
+            if ab:
+                for line in ab.group(1).splitlines():
+                    v = re.sub(r"^\s*-\s*", "", line).strip().strip("\"\'" ).lower()
+                    if v:
+                        valid.add(v)
+
+    roots = (
+        [content / "Campaigns/Campaign 2", content / "World/Vanestra"]
+        if campaign == "Campaign 2"
+        else [content]
+    )
+    link_re = re.compile(r"(?<!!)\[\[([^\]|#]+)(?:#[^\]|]+)?(?:\|[^\]]+)?\]\]")
+    missing: list[str] = []
+    for root in roots:
+        if not root.exists():
+            continue
+        for md in sorted(root.rglob("*.md")):
+            raw = md.read_text(encoding="utf-8-sig", errors="replace")
+            no_code = re.sub(r"```.*?```", "", raw, flags=re.S)
+            for m in link_re.finditer(no_code):
+                t = m.group(1).strip()
+                t_low = t.lower()
+                norm = t_low.removeprefix("content/").removesuffix(".md")
+                if t_low not in valid and norm not in valid:
+                    missing.append(f"{md.relative_to(VAULT).as_posix()} -> [[{t}]]")
+    return missing
+
 def main() -> None:
     ap = argparse.ArgumentParser(
         description="Stage, preview, and publish a new chronicle .docx from _inbox/."
@@ -103,6 +144,7 @@ def main() -> None:
     ap.add_argument("--keep-inbox", action="store_true", help="Do not move processed .docx files to _inbox/archive/.")
     ap.add_argument("--push", action="store_true", help="Skip the push prompt and automatically commit + push after publish confirmation.")
     ap.add_argument("--no-audit", action="store_true", help="Skip post-publish UTF-8/YAML/link sanity check.")
+    ap.add_argument("--strict-links", action="store_true", help="Fail audit if unresolved wikilinks are found.")
     args = ap.parse_args()
 
     docx_files = find_docx_files(args.files)

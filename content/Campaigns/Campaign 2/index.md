@@ -39,4 +39,4 @@ tags:
 * **Sessions:** [[Session 20261108]]
 * **Active Quests:** [[The Daggatt Lighthouse]]
 * **Key NPCs:** [[Master Drev]], [[Bishop Greggan]], [[Nell]], [[Brick]], [[The Predecessor]], [[The Mentor]]
-* **Extracts:** [[Gwilym Prologue]]
+* **Extracts:** [[Campaigns/Campaign 2/Extracts/Gwilym Prologue|Gwilym Prologue]]
