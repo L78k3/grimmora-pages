@@ -3,12 +3,13 @@ title: Death
 type: concept
 tags:
   - concept
-  - stub
 ---
 
 # Death
 
 ## Description
+
+In [[World/Vanestra/index|Vanestra]], Death is one of the primary deities/domains recognized alongside Life and War (contrasted with sea-focused faiths like [[World/Vanestra/Concepts/Umberly|Umberly]]). Clergy include a Bishop of Death.
 
 ## Campaign History
 
