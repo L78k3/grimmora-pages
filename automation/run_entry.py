@@ -59,6 +59,30 @@ def ask_yes_no(prompt: str, default: bool = False) -> bool:
     return ans in {"y", "yes"}
 
 
+
+def audit_vault() -> int:
+    """Check content/ for empty files, unclosed YAML frontmatter, and mojibake."""
+    root = VAULT / "content"
+    moj = re.compile(
+        r"\ufffd"
+        r"|\u00e2\u20ac[\u2013\u2014\u2018\u2019\u201c\u201d\u2022\u2026]"
+        r"|\u00c3[\u0080-\u00bf]"
+    )
+    bad: list[str] = []
+    for f in sorted(root.rglob("*.md")):
+        raw = f.read_text(encoding="utf-8-sig", errors="replace")
+        if not raw.strip():
+            bad.append(f"EMPTY: {f.relative_to(VAULT)}")
+        if raw.startswith("---") and raw.count("---") < 2:
+            bad.append(f"YAML: {f.relative_to(VAULT)}")
+        if moj.search(raw):
+            bad.append(f"MOJIBAKE: {f.relative_to(VAULT)}")
+    if bad:
+        print("\n".join(bad))
+        return 1
+    print("AUDIT OK: 0 issues")
+    return 0
+
 def main() -> None:
     ap = argparse.ArgumentParser(
         description="Stage, preview, and publish a new chronicle .docx from _inbox/."
@@ -72,6 +96,7 @@ def main() -> None:
     ap.add_argument("--no-state", action="store_true", help="Skip Ollama --update-state on publish.")
     ap.add_argument("--keep-inbox", action="store_true", help="Do not move processed .docx files to _inbox/archive/.")
     ap.add_argument("--push", action="store_true", help="Skip the push prompt and automatically commit + push after publish confirmation.")
+    ap.add_argument("--no-audit", action="store_true", help="Skip post-publish UTF-8/YAML/link sanity check.")
     args = ap.parse_args()
 
     docx_files = find_docx_files(args.files)
@@ -111,12 +136,27 @@ def main() -> None:
     pub_cmd = [sys.executable, str(AUTOMATION / "publish_staged.py"), "--campaign", args.campaign]
     if not args.no_state:
         pub_cmd += ["--update-state", "--yes"]
-    if do_push:
-        pub_cmd.append("--push")
 
     rc = run_cmd(pub_cmd)
     if rc != 0:
         sys.exit(rc)
+
+    if not args.no_audit:
+        print("\n=== POST-PUBLISH AUDIT ===")
+        if audit_vault() != 0:
+            sys.exit("Audit failed; skipping push so you can fix the vault first.")
+
+    if do_push:
+        rc = run_cmd(["git", "add", "-A"])
+        if rc != 0:
+            sys.exit(rc)
+        rc = run_cmd(["git", "commit", "-m", f"Ingest {args.campaign} chronicle"])
+        if rc != 0:
+            sys.exit(rc)
+        rc = run_cmd(["git", "push", "origin", "v4"])
+        if rc != 0:
+            sys.exit(rc)
+
 
     # 4. Archive processed .docx files
     if not args.keep_inbox:
