@@ -4,18 +4,15 @@ type: world_index
 tags:
   - world
   - vanestra
+---
 
-## Map of the Kingdom of Vanestra
+# The World of Vanestra
 
-![[Vanestra.JPG]]
+![[assets/Vanestra.JPG]]
 
 > [!note] Map Key
 > * **White labels:** Territories and settlements within the **Kingdom of Vanestra**.
 > * **Red labels:** Territories and settlements **outside** the kingdom.
-
----
-
-# The World of Vanestra
 
 Welcome to **Vanestra** ? the setting for [[Campaigns/Campaign 2/index|Campaign 2: A Modern Magical Prometheus]].
 
@@ -26,10 +23,15 @@ Welcome to **Vanestra** ? the setting for [[Campaigns/Campaign 2/index|Campaign 
 
 ## Towns, Villages & Landmarks
 * **[[Alitrestan]]** ? Town northeast of [[Master Drev's Tower]].
-* **[[Daggatt]]** ? Coastal town south of the forest with a prominent lighthouse.
-* **[[Hjemmen]]** ? Village northwest of the tower; [[Gwilym]]'s birthplace.
+* **[[Bakkar]]** ? Northern town.
+* **[[Daggatt]]** ? Coastal port town south of the forest with a prominent lighthouse.
+* **[[Dessany]]** ? Island village near [[Daggatt]] with a lighthouse and farmland.
+* **[[Finel]]** ? Town to the west, close to the capital.
+* **[[Hjemmen]]** ? Port town northwest of the tower; [[Gwilym]]'s birthplace.
 * **[[Master Drev's Tower]]** ? Secluded research tower and restricted library north of [[Daggatt]].
 
 ## Organizations
 * **[[The Triumvirate]]** ? Ruling state authority and Inquisition.
 * **[[Disciples of War]]** ? Martial faction operating in Vanestra.
+* **[[Royal Guard]]** ? Military force of the kingdom.
+* **[[The Wizards]]** ? Arcane collective tolerated by the Triumvirate.
