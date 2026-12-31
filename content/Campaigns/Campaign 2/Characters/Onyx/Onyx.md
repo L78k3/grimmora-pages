@@ -44,3 +44,6 @@ tags:
 ## Modules
 * [[Onyx Combat|⚔️ Combat Profile]]
 * [[content/Campaigns/Campaign 2/Characters/Onyx/index|🛡️ Session Dashboard]]
+
+## Campaign History
+* **[[Entry 01]]:** Joined the party on the road disguised as 'Blanca' with her mouse, Moss. Coaxed [[Mystery Man]] down from an oak tree by scaring off the rabbits, spoke with the injured goblin Spiggle, and communicated via *Message* with a forest dragon during night watch. Gathered papers from the dead Bishop of War's desk in [[Daggatt]], gave [[Gwilym]] an Eerie Token fingernail, and triggered her first Wild Magic surge during the bear fight at [[Master Drev's Tower]].

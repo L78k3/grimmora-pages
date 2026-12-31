@@ -18,6 +18,7 @@ tags:
 ## Narrative Movements
 
 ### Movement I: The Road to Daggatt
+* **[[Entry 01]]:** Hired by [[Shrike]] in [[Hjemmen]], met [[Mystery Man]] and [[Jasper]] on the road, uncovered the destruction of [[Daggatt]], and fought off bears at [[Master Drev's Tower]].
 * **[[Session 20261108]]:** Repelled a goblin ambush on the road from [[Hjemmen]], found [[Daggatt]] slaughtered, and fought off two brown bears attacking [[Master Drev's Tower]], leaving [[Master Drev]] unconscious.
 
 ---
@@ -27,6 +28,8 @@ tags:
 * **[[Edek|Edek Firehelm]]** ? Hill Dwarf Barbarian 2 *(Suzanne)*
 * **[[Gwilym|Gwilym Lackmount]]** ? Human Wizard (Abjuration) 2 *(Luke)*
 * **[[Onyx]]** ? Hexblood Sorcerer (Wild Magic) *(Emily)*
+* **[[Mystery Man]]** ? Wood Elf Ranger *(Paul)*
+* **[[Jasper|Jasper Copperwind]]** ? Human Cleric
 
 ---
 
@@ -35,5 +38,5 @@ tags:
 * **[[Campaigns/Campaign 2/Characters/index|Characters]]** ? Party dossiers, combat modules, and character sheets.
 * **Sessions:** [[Session 20261108]]
 * **Active Quests:** [[The Daggatt Lighthouse]]
-* **Key NPCs:** [[Master Drev]], [[Bishop Greggan]], [[Jasper (Cleric)]], [[Daggatt Jail Survivor]], [[Brick]], [[The Predecessor]], [[The Mentor]]
+* **Key NPCs:** [[Master Drev]], [[Bishop Greggan]], [[Daggatt Jail Survivor]], [[Brick]], [[The Predecessor]], [[The Mentor]]
 * **Extracts:** [[Gwilym Prologue]]

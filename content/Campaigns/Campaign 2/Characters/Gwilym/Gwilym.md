@@ -52,3 +52,6 @@ Thrust into Drev's isolated tower, Gwilym was forced to adapt to the life of a '
 ## Modules
 * [[Gwilym Combat|⚔️ Combat Profile]]
 * [[content/Campaigns/Campaign 2/Characters/Gwilym/index|🛡️ Session Dashboard]]
+
+## Campaign History
+* **[[Entry 01]]:** Hired by [[Shrike]] in [[Hjemmen]] while already on an errand from [[Master Drev]] to [[Daggatt]]. Went down during a goblin ambush before [[Jasper]] healed him, then put the remaining goblins to sleep. Gave water to the imprisoned cook in [[Lord Kitainu]]'s cellar, took a hidden coffer from Kitainu's office, and fought two brown bears at [[Master Drev's Tower]] before finding [[Master Drev]] unconscious inside.
