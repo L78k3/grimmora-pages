@@ -14,6 +14,7 @@ tags:
 > [!info] Character Overview
 > **Race:** Human
 > **Class:** Cleric
+> **Player:** Kit
 
 **Jasper Copperwind** is a young human cleric who brands himself as something of a hedge witch. He walks with an unusual gait, struggles to move around fluidly, and carries a satchel full of mostly religious texts.
 

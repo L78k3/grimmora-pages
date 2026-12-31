@@ -29,7 +29,7 @@ tags:
 * **[[Gwilym|Gwilym Lackmount]]** ? Human Wizard (Abjuration) 2 *(Luke)*
 * **[[Onyx]]** ? Hexblood Sorcerer (Wild Magic) *(Emily)*
 * **[[Mystery Man]]** ? Wood Elf Ranger *(Paul)*
-* **[[Jasper|Jasper Copperwind]]** ? Human Cleric
+* **[[Jasper|Jasper Copperwind]]** ? Human Cleric *(Kit)*
 
 ---
 
