@@ -1,8 +1,8 @@
 ---
 title: Daggatt
 type: town
-region: Unknown
-population: Severely Depleted (Massacred)
+region: "[[The Kingdom of Venestra]]"
+population: Severely Depleted (formerly ~800)
 tags:
   - location/town
   - visited
@@ -11,29 +11,39 @@ tags:
 # Daggatt
 
 ## What We Know
-Daggatt is a nearby coastal town that Gwilym previously visited under the guise of running errands. It has recently been the site of a brutal massacre by an unknown force. 
+Daggatt is a coastal port town a day and a half's walk south of [[Hjemmen]] that previously had a population of around 800. [[Gwilym]] previously visited under the guise of running errands. It has recently been wrecked and its inhabitants massacred by forces yet unknown.
 
 ## Geography
-Located several hours south of Master Drev's Tower and the edge of the dense northern forests. Sits on the coast with a prominent lighthouse.
+Located several hours south of [[Master Drev's Tower]] and the edge of the dense northern forests. The main road from [[Hjemmen]] leads through the ruined town gates and runs along the quayside. The surrounding farmlands are completely abandoned of both people and livestock.
 
 ## Points of Interest
-* **The Governor's Mansion (Jail):** The underground cells are currently being used as a fortified safe room by a small group of survivors.
+* **The Governor's Manor (and Cellar Jail):** Located near the centre of town. The underground cells held the town's few surviving prisoners, and the party later used the manor as a makeshift base of operations.
+* **The Church:** Sits in the centre of town near the governor's manor. Made of stone, it weathered most of the attack though its roof collapsed.
+* **The Quayside & Harbour:** Warehouses, shops, and houses have been smashed, and boats lie half-sunk in the water.
 * **The Daggatt Lighthouse:** The beacon has been extinguished, leaving coastal ships in severe danger.
 
 ## Notable NPCs
-* **Daggatt Jail Survivor:** A mother of two who was hiding in the jail, actively praying to the Tempest Gods for her sailor husband's return. 
+* **[[Lord Kitainu]]:** Governor of Daggatt; found crushed to death in his office.
+* **Grik, Bishop of War:** Found dead in his chapel office, struck in the back of the head through the window behind him.
+* **Bishop of Life:** Found dead in the chapel infirmary.
+* **Bishop of Death:** Found crushed to death in the nave while trying to escort acolytes into the catacombs.
+* **[[Nell]] & her two daughters:** A halfling follower of [[Umberly|Umberlee]] incarcerated for praying for her sailor husband [[Bren]]; released by the party.
+* **[[Eelan]]:** A half-elf teenager incarcerated for graffiti; released by the party.
+* **Imprisoned Cook:** Claimed to have been jailed for making a bad meal for [[Lord Kitainu]], though clearly lying.
 
 ## Services & Supplies
 * Currently defunct. The town is filled with ruins and scavengers.
 
 ## Current Situation
-The town was recently slaughtered. The only known survivors were hidden in the jail beneath the governor's mansion. Hyenas and vultures have moved in to scavenge.
+The town was recently slaughtered, with bodies scattered across the streets and no building left untouched. Hyenas and vultures have moved in to scavenge.
 
 ## Travel Connections
-* North: Master Drev's Tower
+* **North:** [[Master Drev's Tower]], [[Hjemmen]]
+* **Nearby (Island):** [[Dessany]]
 
 ## Our Experience
-**Session 20261108:** The party arrived to find the town slaughtered. After clearing out beast scavengers, we discovered survivors in the governor's jail. We sent a mother and her two children toward the next town, one day away, before heading toward the darkened lighthouse.
+* **[[Entry 01]]:** The party arrived to find Daggatt in ruins, cleared out scavengers, investigated the collapsed chapel and [[Lord Kitainu]]'s manor, and released [[Nell]] (with her daughters) and [[Eelan]] from the cellar cells.
+* **[[Session 20261108]]:** After clearing out beast scavengers, the party discovered survivors in the governor's jail and sent [[Nell]] and her two children toward [[Bakkar]] before heading toward the darkened lighthouse.
 
-**Region:** Unknown
-**Related Locations:** Master Drev's Tower • Alitrestan
+**Region:** [[The Kingdom of Venestra]]
+**Related Locations:** [[Master Drev's Tower]] ? [[Hjemmen]] ? [[Dessany]] ? [[Alitrestan]]

@@ -1,0 +1,15 @@
+---
+title: The Wizards
+type: organization
+region: "[[The Kingdom of Venestra]]"
+tags:
+  - organization
+---
+
+# The Wizards
+
+## What We Know
+**The Wizards** are a collective of arcane practitioners who are moderately tolerated by the Triumvirate?if only because an all-out war against them would not be easily won without great cost.
+
+## Beliefs
+They worship **Sel?ne**, goddess of knowledge.

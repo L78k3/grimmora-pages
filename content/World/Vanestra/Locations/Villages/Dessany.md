@@ -1,12 +1,11 @@
 ---
 title: Dessany
 type: village
-region:
-population:
+region: "[[The Kingdom of Venestra]]"
+population: Unknown
 tags:
   - location/village
   - unvisited
-  - stub
 ---
 
 # Dessany
@@ -15,16 +14,14 @@ tags:
 > The party has not yet traveled to this location. Remove this callout when visited.
 
 ## What We Know
-
-## Character
+Dessany is a small village situated on an island off the coast near [[Daggatt]], isolated from the mainland by a narrow channel of water and connected by a bridge. It has plenty of fertile farmland.
 
 ## Points of Interest
-
-## People
+* **The Lighthouse:** Stands on the island overlooking the bay.
+* **Small Chapel:** Maintains a token Triumvirate presence.
 
 ## Getting Here
+Take the right-hand fork across the grassy moors near [[Daggatt]] and cross the bridge over the narrow channel.
 
 ## Our Experience
-
-* **[[Entry 01]] (First appearance):**
-  > To the right is Dessany, a small village situated on an island and reached via a bridge over a narrow channel. It has a lighthouse and plenty of fertile farmland.
+* **[[Entry 01]] (First mention):** Spotted across the bay as the party approached [[Daggatt]].

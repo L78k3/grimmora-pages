@@ -1,37 +1,24 @@
 ---
 title: Eelan
 type: npc
-race:
-class:
-location:
-affiliation:
-status:
+race: Half-Elf
+class: Commoner
+location: "[[Daggatt]]"
+affiliation: None
+status: Alive
 tags:
   - npc
-  - major-character
-  - stub
 ---
 
 # Eelan
 
 > [!info] Character Overview
-> **Race:**
->
-> **Class:**
->
-> **Affiliation:**
->
-> **Location:**
->
-> **Status:**
+> **Race:** Half-Elf
+> **Location:** With the party ([[Daggatt]])
+> **Status:** Alive
 
 ## Biography & Personality
+**Eelan** is a half-elf adolescent who was arrested and locked in the second cell beneath [[Lord Kitainu]]'s manor in [[Daggatt]] for graffiti vandalism done on a dare to insult the governor.
 
 ## Campaign History
-
-* **[[Entry 01]] (First appearance):**
-  > Nell says they'll travel north, to Buckar. Her husband, Bren, was on the Coral Wanderer. The half-elf teenager, Eelan, opts to stay with the party.
-
-## Key Relationships
-
-## Notable Equipment
+* **[[Entry 01]]:** Found dehydrated and terrified in the governor's cellar. After being freed by the party alongside [[Nell]] and her daughters, he opted to stay with the party.

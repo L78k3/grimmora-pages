@@ -1,37 +1,28 @@
 ---
 title: Lord Kitainu
 type: npc
-race:
-class:
-location:
-affiliation:
-status:
+race: Unknown
+class: Noble
+location: "[[Daggatt]]"
+affiliation: Governor of Daggatt
+status: Deceased
 tags:
   - npc
   - major-character
-  - stub
 ---
 
 # Lord Kitainu
 
 > [!info] Character Overview
-> **Race:**
->
-> **Class:**
->
-> **Affiliation:**
->
-> **Location:**
->
-> **Status:**
+> **Affiliation:** Governor of [[Daggatt]]
+> **Location:** [[Daggatt]]
+> **Status:** Deceased
 
 ## Biography & Personality
+**Lord Kitainu** was the Governor of [[Daggatt]], a man known for his temper who regularly made strong examples of his enemies. He appears to have been conspiring with [[Lady Yir]], Governor of [[Finel]].
 
 ## Campaign History
-
-* **[[Entry 01]] (First appearance):**
-  > First: A human man, leaning against a wall, clearly dehydrated. He wearily but desperately takes a drink from Gwyl. He claims to be a cook who angered Lord Kitainu with a poor dish.
+* **[[Entry 01]]:** Found dead in his manor office by [[Edek]], crushed by falling debris during the attack on [[Daggatt]]. Two letters were recovered from his body, and [[Gwilym]] took a hidden coffer from the room.
 
 ## Key Relationships
-
-## Notable Equipment
+* **[[Lady Yir]]:** Apparent co-conspirator.
