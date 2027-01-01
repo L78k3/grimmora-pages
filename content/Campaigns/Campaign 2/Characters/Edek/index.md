@@ -25,3 +25,7 @@ cssclasses: [dashboard]
 * [[Edek Inventory|🎒 Inventory]]
 * [[Edek|📜 Biography & Lore]]
 * **Latest Sheet:** [sheet20261108.pdf](Sheet%20Archives/sheet20261108.pdf)
+
+## Archived Character Sheets (Mockup B ? Subpage)
+
+* [[Campaigns/Campaign 2/Characters/Edek/Sheet Archives/index|View Edek Sheet Archives]]
